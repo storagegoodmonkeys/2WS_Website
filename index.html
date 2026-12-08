@@ -366,7 +366,9 @@ img.tint{animation:tint-in 1.1s var(--ease) .35s both}
 /* on tall, narrow screens keep the right side, where the two walkers are */
 @media (max-aspect-ratio:1/1){.through-photo{object-position:92% 50%}}
 .through-shade{position:absolute;inset:0;z-index:1;opacity:0;background:linear-gradient(180deg,rgba(23,25,23,.55) 0%,rgba(23,25,23,0) 26%,rgba(23,25,23,0) 50%,rgba(23,25,23,.72) 100%)}
-.through-veil{position:absolute;z-index:2;left:50%;top:42%;width:min(76vw,1160px);aspect-ratio:403.07/121.63;overflow:visible;translate:-50% -50%;transform-origin:80% 14.6%}
+/* the veil is a screen-sized SVG; script moves and scales the mark inside it every frame, so the edge is drawn
+   as a vector at every size (a CSS scale of 140x left Safari scaling up a low-resolution bitmap: blurry) */
+.through-veil{position:absolute;z-index:2;inset:0;width:100%;height:100%}
 .through-veil > rect{fill:var(--paper)}
 .through-intro{position:absolute;z-index:3;inset:auto 0 0 0;padding:0 var(--margin) clamp(32px,6vh,72px)}
 .through-intro .grid{align-items:end;margin-top:var(--s-1)}
@@ -535,7 +537,6 @@ img.tint{animation:tint-in 1.1s var(--ease) .35s both}
     .verb.r .verb-side{animation-name:in-l}
     .manifesto p:not(.meta){animation:line-focus linear both;animation-timeline:view();animation-range:entry 10% cover 38%}
     /* Through the Mark */
-    .through-veil{animation:through linear both;animation-timeline:--through;animation-range:contain 6% contain 74%}
     .through-intro{animation:t-out linear both;animation-timeline:--through;animation-range:contain 0% contain 16%}
     .through-shade{animation:t-in linear both;animation-timeline:--through;animation-range:contain 50% contain 80%}
     .through-outro{animation:t-rise linear both;animation-timeline:--through;animation-range:contain 70% contain 90%}
@@ -552,7 +553,6 @@ img.tint{animation:tint-in 1.1s var(--ease) .35s both}
 @keyframes in-l{from{opacity:0;transform:translateX(-22vw)}to{opacity:1;transform:none}}
 @keyframes in-r{from{opacity:0;transform:translateX(22vw)}to{opacity:1;transform:none}}
 @keyframes line-focus{from{opacity:.18}to{opacity:1}}
-@keyframes through{0%{transform:scale(1)}35%{transform:scale(2.4)}65%{transform:scale(10)}100%{transform:scale(140)}}
 @keyframes t-out{to{opacity:0;transform:translateY(-40px)}}
 @keyframes t-in{to{opacity:1}}
 @keyframes t-rise{from{opacity:0;transform:translateY(32px)}to{opacity:1;transform:none}}
@@ -606,6 +606,8 @@ img.tint{animation:tint-in 1.1s var(--ease) .35s both}
   /* narrow footer: one full field of light; the bar goes clear and white, the big logo takes the top line */
   .nav.on-footer{background:transparent !important;color:var(--paper)}
   .nav.on-footer .nav-mark{opacity:0;pointer-events:none}
+  .nav .lang{transition:opacity var(--t-ui) var(--ease),visibility var(--t-ui)}
+  .nav.on-footer .lang{opacity:0;visibility:hidden}
   .footer > .wrap{padding-top:clamp(14px,2.4vw,24px)}
   .f-sign svg{width:clamp(150px,22vw,220px)}
   .f-sign .display{text-shadow:0 0 28px rgba(23,25,23,.55)}
@@ -645,7 +647,8 @@ img.tint{animation:tint-in 1.1s var(--ease) .35s both}
   .form{grid-template-columns:1fr}
   .c-panel{margin-inline:calc(var(--margin) * -1)}
   .form-foot .btn{width:100%;justify-content:space-between}
-  .footer{position:relative;min-height:100vh;min-height:100svh}
+  /* lvh, not svh: with Safari's toolbar tucked away a 100svh footer left a strip of Contact above it, under the bar */
+  .footer{position:relative;min-height:100vh;min-height:100lvh}
   .f-cols > div:nth-child(1),.f-cols > div:nth-child(2){display:none}
   .f-cols > div:nth-child(n){grid-column:span 6;margin-top:0}
   .f-base{flex-direction:column}
@@ -844,7 +847,7 @@ img.tint{animation:tint-in 1.1s var(--ease) .35s both}
       <p class="meta p-top"><span class="dot" aria-hidden="true"></span>Flagship<span aria-hidden="true">/</span>Flick! The Social Lighter<span aria-hidden="true">/</span>A venture by 2WStudio<span aria-hidden="true">/</span>Now live</p>
       <p class="p-no" aria-hidden="true">No. 01</p>
       <h3 class="p-logo" id="flick-title"><a class="logo-link" href="https://sosyalcakmak.com" target="_blank" rel="noopener"><span class="sr-only">Flick! Social</span><svg class="logo-flick" aria-hidden="true"><use href="#flick-logotype"/></svg></a></h3>
-      <a class="p-site" href="https://sosyalcakmak.com" target="_blank" rel="noopener"><span>sosyalcakmak.com</span><span class="arrow" aria-hidden="true">&nearr;</span></a>
+      <a class="p-site" href="https://sosyalcakmak.com" target="_blank" rel="noopener"><span>sosyalcakmak.com</span><span class="arrow" aria-hidden="true">&nearr;&#xFE0E;</span></a>
       <div class="p-base">
         <p class="pt"><span class="pt-n">01</span>This is a “social lighter” community.</p><p class="pt"><span class="pt-n">02</span>Scan the code on the lighter, or type it in.</p><p class="pt"><span class="pt-n">03</span>Somebody finds your lighter and the first spark happens.</p>
         <p class="meta f-tags p-end">iOS &amp; Android / Social lighter / Community</p>
@@ -858,7 +861,7 @@ img.tint{animation:tint-in 1.1s var(--ease) .35s both}
       <p class="meta p-top"><span class="dot" aria-hidden="true"></span>No. 02<span aria-hidden="true">/</span>Learn as you read<span aria-hidden="true">/</span>A venture by 2WStudio<span aria-hidden="true">/</span>Now live</p>
       <p class="p-no" aria-hidden="true">No. 02</p>
       <h3 class="p-logo" id="mk-title"><a class="logo-link" href="https://marklings.com" target="_blank" rel="noopener"><span class="sr-only">Marklings</span><svg class="logo-mk" aria-hidden="true"><use href="#marklings-wordmark"/></svg></a></h3>
-      <a class="p-site" href="https://marklings.com" target="_blank" rel="noopener"><span>marklings.com</span><span class="arrow" aria-hidden="true">&nearr;</span></a>
+      <a class="p-site" href="https://marklings.com" target="_blank" rel="noopener"><span>marklings.com</span><span class="arrow" aria-hidden="true">&nearr;&#xFE0E;</span></a>
       <div class="p-base">
         <p class="pt"><span class="pt-n">01</span>Mark only the words you don’t know.</p><p class="pt"><span class="pt-n">02</span>Snap the page; the AI reads and translates the marked words.</p><p class="pt"><span class="pt-n">03</span>Reinforce with cards and quizzes.</p>
         <p class="meta f-tags p-end">iPhone / Reading / Vocabulary</p>
@@ -960,12 +963,12 @@ img.tint{animation:tint-in 1.1s var(--ease) .35s both}
     <div class="through-pin">
       <img class="through-photo" src="assets/images/about-concrete-corridor.jpg" width="1536" height="1024" alt="" loading="lazy">
       <div class="through-shade" aria-hidden="true"></div>
-      <svg class="through-veil" viewBox="1204.61 429.19 403.07 121.63" aria-hidden="true" focusable="false">
-        <defs><mask id="through-hole" maskUnits="userSpaceOnUse" x="-60000" y="-60000" width="120000" height="120000">
-          <rect x="-60000" y="-60000" width="120000" height="120000" fill="#fff"/>
-          <use href="#logomark" x="1204.61" y="429.19" width="403.07" height="121.63" fill="#000"/>
+      <svg class="through-veil" aria-hidden="true" focusable="false">
+        <defs><mask id="through-hole" maskUnits="userSpaceOnUse" x="0" y="0" width="100%" height="100%">
+          <rect width="100%" height="100%" fill="#fff"/>
+          <use href="#logomark" data-through-mark fill="#000"/>
         </mask></defs>
-        <rect x="-60000" y="-60000" width="120000" height="120000" mask="url(#through-hole)"/>
+        <rect width="100%" height="100%" mask="url(#through-hole)"/>
       </svg>
       <div class="through-intro">
         <p class="runhead"><span>03</span><span>About</span><span>A culture, not a category.</span></p>
@@ -1045,8 +1048,8 @@ img.tint{animation:tint-in 1.1s var(--ease) .35s both}
           <div>
             <p class="meta muted">Follow</p>
             <ul class="socials">
-              <li><a href="https://instagram.com/2wstudio" target="_blank" rel="noopener">Instagram <span class="arrow" aria-hidden="true">&nearr;</span></a></li>
-              <li><a href="https://x.com/2wstudio" target="_blank" rel="noopener">X <span class="arrow" aria-hidden="true">&nearr;</span></a></li>
+              <li><a href="https://instagram.com/2wstudio" target="_blank" rel="noopener">Instagram <span class="arrow" aria-hidden="true">&nearr;&#xFE0E;</span></a></li>
+              <li><a href="https://x.com/2wstudio" target="_blank" rel="noopener">X <span class="arrow" aria-hidden="true">&nearr;&#xFE0E;</span></a></li>
             </ul>
           </div>
           <div>
@@ -1191,7 +1194,7 @@ img.tint{animation:tint-in 1.1s var(--ease) .35s both}
 
   /* nav: solid after 40px; while the cover is showing it stays clear and hides its mark
      (the cover carries the full logo) */
-  var nav=document.querySelector('[data-nav]'), ventures=document.getElementById('ventures'), heroLogo=document.querySelector('.hero-logo'), ticking=false;
+  var nav=document.querySelector('[data-nav]'), ventures=document.getElementById('ventures'), heroLogo=document.querySelector('.hero-logo'), footerByObserver=false, footerByScroll=false, ticking=false;
   function navState(){
     ticking=false;
     var navH=nav.offsetHeight;
@@ -1200,6 +1203,11 @@ img.tint{animation:tint-in 1.1s var(--ease) .35s both}
     if(heroLogo){ var lr=heroLogo.getBoundingClientRect(); nav.style.setProperty('--ride',Math.max(0,lr.top+lr.height/2-navH/2).toFixed(1)+'px'); }
     nav.classList.toggle('is-solid',window.scrollY>40);
     nav.classList.toggle('on-cover',ventures.getBoundingClientRect().top>navH);
+    /* at the very end of the page the footer always counts, whatever the surface check saw
+       (a sticky footer's own top sits at 0 the whole time it waits under Contact, so it can't be the test) */
+    var de=document.documentElement;
+    footerByScroll = window.scrollY+window.innerHeight>=de.scrollHeight-2;
+    nav.classList.toggle('on-footer',footerByObserver||footerByScroll);
   }
   window.addEventListener('scroll',function(){ if(!ticking){ ticking=true; requestAnimationFrame(navState); } },{passive:true});
   window.addEventListener('resize',navState); window.addEventListener('load',navState); setTimeout(navState,1600);
@@ -1209,16 +1217,47 @@ img.tint{animation:tint-in 1.1s var(--ease) .35s both}
      except surfaces marked data-surface-under (the footer waiting beneath Contact) */
   var surfEls=Array.prototype.slice.call(document.querySelectorAll('[data-surface]')), under=new Set();
   var throughEl=document.querySelector('[data-through]');
-  var surf=new IntersectionObserver(function(es){
-    es.forEach(function(e){ e.isIntersecting?under.add(e.target):under.delete(e.target);
-      if(e.target.hasAttribute('data-through-deep') && throughEl) throughEl.classList.toggle('is-deep',e.isIntersecting); });
-    var pick=null, low=null;
-    surfEls.forEach(function(el){ if(!under.has(el)) return; if(el.hasAttribute('data-surface-under')) low=el; else pick=el; });
+  /* read from geometry on every scroll frame: the old observer band (36px down to 4% of the screen height)
+     had no height on screens under 900px tall, so iPhone Safari never saw a surface under the bar */
+  function surfState(){
+    var pick=null, low=null, y=36;
+    surfEls.forEach(function(el){ var r=el.getBoundingClientRect(), on=r.top<=y && r.bottom>y;
+      if(el.hasAttribute('data-through-deep') && throughEl) throughEl.classList.toggle('is-deep',on);
+      if(!on) return; if(el.hasAttribute('data-surface-under')) low=el; else pick=el; });
     if(!pick) pick=low; /* the footer only counts once Contact has moved off the bar */
     if(pick) nav.setAttribute('data-on',pick.getAttribute('data-surface'));
-    nav.classList.toggle('on-footer',!!pick && pick.hasAttribute('data-surface-under'));
-  },{rootMargin:'-36px 0px -96% 0px'});
-  surfEls.forEach(function(s){surf.observe(s)});
+    footerByObserver=!!pick && pick.hasAttribute('data-surface-under');
+    nav.classList.toggle('on-footer',footerByObserver||footerByScroll);
+  }
+  var sTick=false;
+  window.addEventListener('scroll',function(){ if(!sTick){ sTick=true; requestAnimationFrame(function(){ sTick=false; surfState(); }); } },{passive:true});
+  window.addEventListener('resize',surfState); window.addEventListener('load',surfState);
+  surfState();
+
+  /* Through the Mark: the logomark is a window onto the photograph and opens as you scroll.
+     Same path as before (scale 1, 2.4, 10, 140 over contain 6% to 74%), drawn as a vector each frame. */
+  var tMark=document.querySelector('[data-through-mark]'), tPin=throughEl && throughEl.querySelector('.through-pin');
+  if(tMark && tPin){
+    var tMove=!reduce && window.CSS && CSS.supports('animation-timeline','view()'), tTick=false,
+        tKeys=[[0,1],[.35,2.4],[.65,10],[1,140]];
+    var throughDraw=function(){
+      tTick=false;
+      var pw=tPin.clientWidth, ph=tPin.clientHeight, w=Math.min(window.innerWidth*.76,1160), h=w*121.63/403.07,
+          x0=pw/2-w/2, y0=ph*.42-h/2, s=1;
+      if(tMove){
+        var r=throughEl.getBoundingClientRect(), span=r.height-window.innerHeight;
+        if(r.bottom<0 || r.top>window.innerHeight) return;
+        var p=span>0 ? (-r.top/span-.06)/.68 : 0; p=Math.min(1,Math.max(0,p));
+        for(var i=1;i<tKeys.length;i++){ if(p<=tKeys[i][0]){ var a=tKeys[i-1], b=tKeys[i]; s=a[1]+(b[1]-a[1])*(p-a[0])/(b[0]-a[0]); break; } }
+      }
+      var ox=x0+w*.8, oy=y0+h*.146;
+      tMark.setAttribute('x',(ox-(ox-x0)*s).toFixed(2)); tMark.setAttribute('y',(oy-(oy-y0)*s).toFixed(2));
+      tMark.setAttribute('width',(w*s).toFixed(2)); tMark.setAttribute('height',(h*s).toFixed(2));
+    };
+    if(tMove) window.addEventListener('scroll',function(){ if(!tTick){ tTick=true; requestAnimationFrame(throughDraw); } },{passive:true});
+    window.addEventListener('resize',function(){ requestAnimationFrame(throughDraw); });
+    throughDraw();
+  }
 
   /* active nav link */
   var links=document.querySelectorAll('.nav-links a[href^="#"]:not(.btn)');
