@@ -1,7 +1,8 @@
 {
   "redirects": [
     { "source": "/about.html", "destination": "/#about", "permanent": true },
-    { "source": "/about", "destination": "/#about", "permanent": true }
+    { "source": "/about", "destination": "/#about", "permanent": true },
+    { "source": "/", "has": [{ "type": "query", "key": "lang", "value": "tr" }], "destination": "/tr/", "permanent": true }
   ],
   "headers": [
     {
