@@ -1207,13 +1207,14 @@ img.tint{animation:tint-in 1.1s var(--ease) .35s both}
     if(window.noOrphans) window.noOrphans();
   }
   /* The English page lives at /, the Turkish page at /tr/ (both are real pages Google can index).
-     Visitors who chose Turkish before, or whose browser is Turkish, are sent from / to /tr/. */
+     / always opens in English (founder, 2026-12-09): no redirect by browser language or an earlier choice;
+     only the EN / TR switch or a ?lang=tr link leads to /tr/. */
   var PAGE=document.documentElement.lang==='tr'?'tr':'en', HOME={en:'/',tr:'/tr/'};
   var q=new URLSearchParams(location.search).get('lang'), saved=null;
   try{ saved=localStorage.getItem('lang'); }catch(e){}
   if(PAGE==='tr'){ cur='tr'; }
   else{
-    var want=(q==='tr'||q==='en') ? q : (saved || ((navigator.language||'').toLowerCase().indexOf('tr')===0 ? 'tr' : 'en'));
+    var want=(q==='tr') ? 'tr' : 'en';
     if(want==='tr'){ location.replace(HOME.tr+location.hash); return; }
   }
   document.querySelectorAll('[data-lang]').forEach(function(b){ b.addEventListener('click',function(){
