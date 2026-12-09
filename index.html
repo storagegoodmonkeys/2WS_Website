@@ -7,7 +7,7 @@
 <meta name="description" content="2WStudio is an independent venture studio in Dubai, exploring ideas across science, project management, trading, adventure, AI automation and digital products and turning possibilities into something real.">
 <link rel="canonical" href="https://www.2wstudio.com/">
 <link rel="alternate" hreflang="en" href="https://www.2wstudio.com/">
-<link rel="alternate" hreflang="tr" href="https://www.2wstudio.com/?lang=tr">
+<link rel="alternate" hreflang="tr" href="https://www.2wstudio.com/tr/">
 <link rel="alternate" hreflang="x-default" href="https://www.2wstudio.com/">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#171917">
@@ -1200,16 +1200,20 @@ img.tint{animation:tint-in 1.1s var(--ease) .35s both}
     document.querySelectorAll('.field .err,.form-err').forEach(function(e){ e.textContent=''; });
     if(window.noOrphans) window.noOrphans();
   }
+  /* The English page lives at /, the Turkish page at /tr/ (both are real pages Google can index).
+     Visitors who chose Turkish before, or whose browser is Turkish, are sent from / to /tr/. */
+  var PAGE=document.documentElement.lang==='tr'?'tr':'en', HOME={en:'/',tr:'/tr/'};
   var q=new URLSearchParams(location.search).get('lang'), saved=null;
   try{ saved=localStorage.getItem('lang'); }catch(e){}
-  var start = (q==='tr'||q==='en') ? q : (saved || ((navigator.language||'').toLowerCase().indexOf('tr')===0 ? 'tr' : 'en'));
-  if(start==='tr') apply('tr');
+  if(PAGE==='tr'){ cur='tr'; }
+  else{
+    var want=(q==='tr'||q==='en') ? q : (saved || ((navigator.language||'').toLowerCase().indexOf('tr')===0 ? 'tr' : 'en'));
+    if(want==='tr'){ location.replace(HOME.tr+location.hash); return; }
+  }
   document.querySelectorAll('[data-lang]').forEach(function(b){ b.addEventListener('click',function(){
-    var lang=b.getAttribute('data-lang'); if(lang===cur) return;
-    apply(lang);
+    var lang=b.getAttribute('data-lang'); if(lang===PAGE) return;
     try{ localStorage.setItem('lang',lang); }catch(e){}
-    var u=new URL(location.href); if(lang==='tr') u.searchParams.set('lang','tr'); else u.searchParams.delete('lang');
-    history.replaceState(null,'',u.pathname+u.search+u.hash);
+    location.href=HOME[lang]+location.hash;
   }); });
 })();
 </script>
