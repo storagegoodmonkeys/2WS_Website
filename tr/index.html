@@ -1,0 +1,1585 @@
+<!doctype html>
+<html lang="tr"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2WStudio · Dubai merkezli bağımsız bir girişim stüdyosu</title>
+<meta name="description" content="2WStudio, Dubai merkezli bağımsız bir girişim stüdyosu. Bilim, proje yönetimi, ticaret, macera, yapay zekâ otomasyonu ve dijital ürünlerde fikirlerin peşine düşüyor, olasılıkları gerçeğe dönüştürüyor.">
+<link rel="canonical" href="https://www.2wstudio.com/tr/">
+<link rel="alternate" hreflang="en" href="https://www.2wstudio.com/">
+<link rel="alternate" hreflang="tr" href="https://www.2wstudio.com/tr/">
+<link rel="alternate" hreflang="x-default" href="https://www.2wstudio.com/">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#171917">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="2WStudio">
+<meta property="og:title" content="2WStudio · Follow the idea.">
+<meta property="og:description" content="Farklı sektörlerde fikirlerin peşine düşen, olasılıkları gerçeğe dönüştüren bağımsız bir girişim stüdyosu.">
+<meta property="og:url" content="https://www.2wstudio.com/tr/"><meta property="og:locale" content="tr_TR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@2wstudio">
+<meta property="og:image" content="https://www.2wstudio.com/assets/brand/Share%20Image%202WS.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="2WStudio: It starts with what if?">
+<meta name="twitter:image" content="https://www.2wstudio.com/assets/brand/Share%20Image%202WS.jpg">
+<meta name="twitter:image:alt" content="2WStudio: It starts with what if?">
+
+<link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
+
+<!-- Fonts
+     Neue Haas Grotesk Display + Text from the Adobe Fonts web project "2wstudio.com" (kit nnd2pkj, founder's Adobe account),
+     families "neue-haas-grotesk-display" / "neue-haas-grotesk-text". Instrument Serif from Google Fonts.
+     Adobe maps the Display cuts one step up: 45 Light = 400, 55 Roman = 500, 65 Medium = 600, 75 Bold = 700.
+     Text is standard: 55 Roman = 400, 65 Medium = 500, 75 Bold = 700. So Display Medium is written 600 here. -->
+<link rel="preconnect" href="https://use.typekit.net" crossorigin="">
+<link rel="stylesheet" href="https://use.typekit.net/nnd2pkj.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "2WStudio",
+  "legalName": "2WStudio L.L.C-FZ",
+  "logo": "https://www.2wstudio.com/assets/brand/logo-primary.svg",
+  "url": "https://www.2wstudio.com/",
+  "email": "info@2wstudio.com",
+  "slogan": "Follow the idea.",
+  "description": "An independent venture studio exploring ideas across industries and turning possibilities into products, experiences and ventures.",
+  "foundingDate": "2025-08",
+  "address": { "@type": "PostalAddress", "addressLocality": "Dubai", "addressRegion": "Meydan FZ", "addressCountry": "AE" },
+  "sameAs": ["https://instagram.com/2wstudio", "https://x.com/2wstudio", "https://maps.google.com/?cid=936444654865645617"]
+}
+</script>
+
+<style>
+/* ============================================================
+   2WStudio · homepage draft v3 (editorial)
+   Source of truth: 2WStudio Brand Identity & Art Direction Master Guide v1.0.
+   The page is set like an independent publication: running heads, a 12 column
+   grid that stays invisible, dramatic type scale, Display + Instrument Serif pairing,
+   numbered figures. Tokens live here only.
+   ============================================================ */
+:root{
+  --carbon:#171917;
+  --paper:#F5F5F3;
+  --acid:#D6F64A;
+  --ink-muted:#5D605B;          /* on Paper, 6.1:1 */
+  --paper-muted:#A6A9A3;        /* on Carbon, 7.4:1 */
+  --rule:rgba(23,25,23,.18);
+  --rule-d:rgba(245,245,243,.22);
+
+  /* Neue Haas Display draws a narrow word space (.15em against Helvetica's .28em); with tight tracking the words ran together */
+  --d-ws:.1em;
+  --display:"neue-haas-grotesk-display","Neue Haas Grotesk Display Pro","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --text:"neue-haas-grotesk-text","Neue Haas Grotesk Text Pro","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --serif:"Instrument Serif",Georgia,"Times New Roman",serif;
+
+  --margin:clamp(16px,4.2vw,80px);
+  /* LAYOUT SYSTEM: 12 columns grouped into 4 modules of 3.
+     A block may start only on line 1, 4, 7 or 10 and spans 3, 6, 9 or 12 columns
+     (the footer already worked this way). Tablet and mobile use two lines: 1 and 7.
+     Vertical space comes in three steps only. Press G on the page to see the lines. */
+  --s-1:clamp(24px,2.6vw,48px);     /* inside a block */
+  --s-2:clamp(44px,4.6vw,84px);     /* between blocks */
+  --s-3:clamp(88px,8.4vw,152px);    /* between sections and chapters */
+  --gutter:clamp(16px,1.25vw,24px);
+  --nav-h:72px;
+
+  --ease:cubic-bezier(.2,.7,.2,1);
+  --ease-out:cubic-bezier(.16,1,.3,1);
+  --t-ui:300ms;
+  --t-reveal:900ms;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:var(--nav-h)}
+body{margin:0;background:var(--paper);color:var(--carbon);font-family:var(--text);font-size:clamp(16px,1.05vw,19px);line-height:1.45;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+button,input,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+/* no orphan words, anywhere on the site */
+p,li,dd,dt,figcaption,blockquote,label,.cap,.lead,.body{text-wrap:pretty}
+h1,h2,h3,h4{text-wrap:balance}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.skip:focus{position:fixed;left:16px;top:16px;z-index:100;width:auto;height:auto;clip:auto;padding:12px 16px;background:var(--acid);color:var(--carbon);font-weight:700}
+
+.s-carbon{background:var(--carbon);color:var(--paper)}
+.s-paper{background:var(--paper);color:var(--carbon)}
+.s-acid{background:var(--acid);color:var(--carbon)}
+
+.wrap{width:100%;max-width:1920px;margin-inline:auto;padding-inline:var(--margin)}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gutter)}
+
+/* ---------- type ---------- */
+.display{margin:0;font-family:var(--display);word-spacing:var(--d-ws);font-weight:700;line-height:.9;letter-spacing:-.05em}
+.display .serif-i{font-weight:400;letter-spacing:-.015em}
+.d-xl{font-size:clamp(56px,9.4vw,184px)}
+.d-l{font-size:clamp(44px,6.2vw,120px)}
+.d-m{font-size:clamp(36px,4.2vw,80px)}
+.serif-i{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.005em}
+.lead{margin:0;max-width:34ch;font-size:clamp(18px,1.45vw,26px);line-height:1.34;letter-spacing:-.01em}
+.body{margin:0;max-width:58ch}
+.body + .body{margin-top:1em}
+.muted{color:var(--ink-muted)}
+.s-carbon .muted{color:var(--paper-muted)}
+.meta{margin:0;font-size:12px;line-height:1.3;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+
+/* running head: number / section / line from the copy library. The one rule a section gets. */
+.runhead{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gutter);align-items:baseline;margin:0;padding-top:14px;border-top:1px solid currentColor;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.runhead > :nth-child(1){grid-column:1 / span 3}
+.runhead > :nth-child(2){grid-column:4 / span 6}
+.runhead > :nth-child(3){grid-column:10 / -1;justify-self:end;text-align:right;font-family:var(--serif);font-style:italic;font-weight:400;font-size:17px;letter-spacing:0;text-transform:none}
+
+/* figures: photo plus a numbered caption */
+.photo{position:relative;overflow:hidden;background:#2A2C2A;margin:0}
+.photo img{width:100%;height:100%;object-fit:cover}
+.bw img,img.bw{filter:grayscale(1) contrast(1.06)}
+/* Science photographs: black and white at rest, colour while you are on them */
+img.tint{animation:tint-in 1.1s var(--ease) .35s both}
+@keyframes tint-in{from{filter:grayscale(1) contrast(1.06)}to{filter:none}}
+.v-reel .photo img{filter:grayscale(1) contrast(1.06);transition:filter .8s var(--ease)}
+.v-reel .photo:hover img,.v-reel .photo:active img{filter:none}
+.fig{margin:0}
+.cap{display:flex;gap:14px;align-items:baseline;margin-top:12px;font-size:15px}
+.cap b{flex:none;font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.cap span{font-family:var(--serif);font-style:italic;font-size:18px;line-height:1.2}
+
+/* ---------- actions ---------- */
+.btn{display:inline-flex;align-items:center;gap:.6em;min-height:48px;padding:0 22px;border:0;border-radius:0;font-size:16px;font-weight:700;text-decoration:none;white-space:nowrap;cursor:pointer;transition:transform var(--t-ui) var(--ease),background-color var(--t-ui) var(--ease)}
+.btn:active{transform:translateY(1px)}
+.btn:disabled{opacity:.6;cursor:progress}
+.btn-acid{background:var(--acid);color:var(--carbon)}
+.btn-acid:hover{background:#E4FA7C}
+.btn-carbon{background:var(--carbon);color:var(--paper)}
+.btn-carbon:hover{background:#2D302D}
+.arrow{display:inline-block;transition:transform var(--t-ui) var(--ease)}
+.btn:hover .arrow,.link:hover .arrow{transform:translateX(4px)}
+.link{display:inline-flex;align-items:center;gap:.5em;min-height:48px;font-weight:700;text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 calc(100% - 12px)/0 1px no-repeat;transition:background-size var(--t-ui) var(--ease)}
+.link:hover{background-size:100% 1px}
+
+.sec{position:relative;padding-block:clamp(32px,3vw,56px) var(--s-3)}
+
+/* ============================================================
+   NAV  (logomark; hidden while the cover shows the full logo)
+   ============================================================ */
+.nav{position:fixed;inset:0 0 auto 0;z-index:50;height:var(--nav-h);color:var(--paper);transition:background-color var(--t-ui) var(--ease),color var(--t-ui) var(--ease)}
+.nav[data-on="paper"],.nav[data-on="acid"]{color:var(--carbon)}
+.nav.is-solid[data-on="carbon"]{background:rgba(23,25,23,.94)}
+.nav.is-solid[data-on="paper"]{background:rgba(245,245,243,.94)}
+.nav.is-solid[data-on="acid"]{background:rgba(214,246,74,.96)}
+.nav.on-cover{background:transparent !important}
+.nav .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.nav-mark{display:flex;align-items:center;min-height:44px;transition:opacity var(--t-ui) var(--ease)}
+.nav.on-cover .nav-mark{opacity:0;pointer-events:none}
+.nav-mark svg{width:76px;height:23px}
+.nav-mark svg,.sheet-top svg{fill:currentColor}
+.nav-links{display:flex;align-items:center;gap:clamp(20px,2.4vw,40px);list-style:none;margin:0;padding:0;transform:translateY(var(--ride,0px))}
+/* hidden controls take their list item with them, so no empty gap pushes the row off the right margin */
+.nav-links li:has(> .menu-btn){display:none}
+.nav-links a:not(.btn){font-size:15px;font-weight:500;text-decoration:none;padding:12px 0;background:linear-gradient(currentColor,currentColor) 0 calc(100% - 8px)/0 1px no-repeat;transition:background-size var(--t-ui) var(--ease)}
+.nav-links a:not(.btn):hover,.nav-links a[aria-current="true"]{background-size:100% 1px}
+.nav .btn{min-height:42px;padding:0 18px;font-size:15px}
+.nav[data-on="acid"] .btn-acid{background:var(--carbon);color:var(--paper)}
+/* language switch: the current language reads full strength, the other one waits at half */
+.lang{display:flex;align-items:center;font-size:13px;font-weight:700;letter-spacing:.06em}
+.lang button{min-width:34px;min-height:44px;padding:0 4px;background:none;border:0;color:inherit;font:inherit;letter-spacing:inherit;cursor:pointer;opacity:.45;transition:opacity var(--t-ui) var(--ease)}
+.lang button[aria-pressed="true"],.lang button:hover{opacity:1}
+.lang span{opacity:.35}
+.menu-btn{display:none;align-items:center;gap:8px;min-height:44px;padding:0 4px;background:none;border:0;font-size:15px;font-weight:500;cursor:pointer}
+
+.sheet{position:fixed;inset:0;z-index:80;background:var(--carbon);color:var(--paper);display:flex;flex-direction:column;padding:0 var(--margin) 32px;visibility:hidden;opacity:0;transition:opacity var(--t-ui) var(--ease),visibility 0s linear var(--t-ui)}
+.sheet.is-open{visibility:visible;opacity:1;transition:opacity var(--t-ui) var(--ease)}
+.sheet-top{height:var(--nav-h);display:flex;align-items:center;justify-content:space-between}
+.sheet-top svg{width:76px;height:23px}
+.sheet .menu-btn{display:inline-flex}
+.sheet nav{margin-top:auto}
+.sheet ol{list-style:none;margin:0 0 40px;padding:0}
+.sheet ol a{display:block;font-family:var(--display);word-spacing:var(--d-ws);font-weight:700;font-size:clamp(44px,12vw,64px);line-height:1.06;letter-spacing:-.04em;text-decoration:none;padding:4px 0}
+.sheet .btn{width:100%;justify-content:space-between}
+.sheet-foot{margin-top:28px;font-size:14px}
+
+/* ============================================================
+   COVER  (full logo masthead over the Wayglim light; the Ventures page slides over it)
+   ============================================================ */
+.cover{height:200vh;height:200dvh}
+.hero{position:sticky;top:0;height:100vh;height:100dvh;overflow:hidden}
+.hero-bg{position:absolute;inset:0;overflow:hidden;pointer-events:none;background:var(--carbon)}
+.hero-in{position:relative;z-index:2;height:100%;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-template-rows:auto auto 1fr auto;column-gap:var(--gutter);padding:22px var(--margin) clamp(28px,5vh,64px)}
+.hero-logo{grid-column:1 / span 3;width:clamp(124px,9.4vw,172px);height:auto;aspect-ratio:403.07/172.12;fill:var(--paper)}
+.hero-meta{grid-column:1 / -1;display:grid;grid-template-columns:subgrid;margin:clamp(28px,4vh,48px) 0 0;padding:14px 0 0;border-top:1px solid var(--rule-d);list-style:none;color:var(--paper)}
+.hero-meta li:nth-child(1){grid-column:1 / span 3}
+.hero-meta li:nth-child(2){grid-column:4 / span 3}
+.hero-meta li:nth-child(3){grid-column:7 / -1}
+.hero-side{grid-column:7 / span 4;grid-row:3;align-self:start;margin-top:clamp(40px,7vh,96px);display:flex;flex-direction:column;gap:28px}
+.hero-side .lead{font-size:clamp(17px,1.25vw,22px);max-width:none}
+.hero-ctas{display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px}
+.hero-title{grid-column:1 / -1;grid-row:4;margin:0 0 0 -.05em;color:var(--paper);text-shadow:0 0 .22em rgba(23,25,23,.6),0 0 .06em rgba(23,25,23,.45);font-size:clamp(60px,10.6vw,204px);line-height:.86;letter-spacing:-.055em;pointer-events:none}
+.hero-line{display:block;clip-path:inset(-.4em -.25em -.32em -.2em)}
+.hero-line > span{display:inline-block}
+.hero-line.l1{font-family:var(--display);word-spacing:var(--d-ws);font-weight:700}
+.hero-line.l2{font-family:var(--serif);font-style:italic;font-weight:400;font-size:1.5em;line-height:.8;letter-spacing:-.025em;padding-right:.1em}
+.hero-line .q{color:var(--acid)}
+/* optical alignment: pull the asterisk back so its ink starts on the I of "It" (measured with Neue Haas Display Bold, holds at every size) */
+.hero-line.l2 > span{margin-left:-.1007em}
+
+/* every page after the cover is opaque and sits above it */
+.over{position:relative;z-index:2}
+
+/* ============================================================
+   01 VENTURES  (an index, set like a contents page)
+   ============================================================ */
+.ventures{margin-top:-100vh;margin-top:-100dvh}
+.opener{margin-top:var(--s-2);align-items:end}
+.opener .display{grid-column:1 / span 9}
+.opener .lead{grid-column:10 / -1;padding-bottom:.4em}
+.v-body{margin-top:var(--s-2)}
+.v-list{grid-column:1 / span 9;list-style:none;margin:0;padding:0;border-bottom:1px solid var(--rule)}
+.venture{border-top:1px solid var(--rule)}
+.v-row{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));column-gap:var(--gutter);padding:clamp(24px,2.2vw,40px) 0 clamp(28px,2.6vw,44px);outline-offset:6px}
+.v-row > .v-num{grid-column:1 / span 3}
+.v-row > div{grid-column:4 / -1}
+.v-num{font-family:var(--serif);font-style:italic;font-size:clamp(28px,2.6vw,48px);line-height:.9;color:var(--ink-muted);transition:color var(--t-ui) var(--ease)}
+.venture h3{margin:0;font-family:var(--display);word-spacing:var(--d-ws);font-weight:700;font-size:clamp(36px,4.4vw,84px);line-height:.94;letter-spacing:-.05em;transition:opacity var(--t-ui) var(--ease),transform 500ms var(--ease-out)}
+.v-def{margin:14px 0 0;max-width:44ch;font-size:clamp(17px,1.2vw,21px);line-height:1.35}
+.v-more{display:grid;gap:12px;justify-items:start;margin-top:14px}
+.v-detail{margin:0;max-width:52ch;color:var(--ink-muted);font-size:16px}
+.v-tags{display:flex;flex-wrap:wrap;gap:4px 16px;margin:0;padding:0;list-style:none;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.v-photo{display:none}
+@media (hover:hover) and (min-width:1025px){
+  .v-list:hover .venture:not(.is-active) h3{opacity:.35}
+}
+.venture.is-active .v-num{color:var(--carbon)}
+.venture.is-active h3{transform:translateX(10px)}
+.v-aside{grid-column:10 / -1;align-self:start;position:sticky;top:calc(var(--nav-h) + 40px);margin:0}
+.v-aside .v-big{display:block;margin:10px 0 0;font-family:var(--serif);font-style:italic;font-size:clamp(120px,13vw,248px);line-height:.8;letter-spacing:-.03em}
+.v-aside .v-name{display:block;margin-top:14px;font-family:var(--display);word-spacing:var(--d-ws);font-weight:600;font-size:18px;letter-spacing:-.01em}
+
+.follow,.ghost{position:fixed;left:0;top:0;width:clamp(220px,19vw,340px);aspect-ratio:4/5;pointer-events:none;z-index:40}
+.follow{opacity:0;transition:opacity 300ms var(--ease)}
+.follow.is-on{opacity:1}
+.follow-in{position:absolute;inset:0;overflow:hidden;background:#2A2C2A;transform:scale(.7);transition:transform 600ms var(--ease-out)}
+.follow.is-on .follow-in{transform:none}
+.follow img,.ghost img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ghost{overflow:hidden;opacity:0}
+
+/* ============================================================
+   IN THE MAKING  (Carbon stage: Flick! as the flagship, Marklings as the second story)
+   ============================================================ */
+.ventures{padding-bottom:var(--s-2)}
+.apps{overflow:clip}
+.apps .dot{display:inline-block;width:8px;height:8px;background:var(--acid)}
+.apps .meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px}
+.apps .f-tags{margin:0;color:var(--paper-muted)}
+.apps-head{padding-block:clamp(32px,3vw,56px) var(--s-1)}
+/* each poster fills the screen and stays put while the next one slides over it */
+.poster{position:sticky;top:0;height:100vh;height:100dvh;overflow:hidden;background:var(--carbon)}
+.poster-bg{position:absolute;inset:0}
+.poster-bg img{width:100%;height:100%;object-fit:cover}
+.poster-flick .poster-bg img{object-position:56% 45%}
+/* a pause before Marklings rises: Flick! stays put, full screen, for half a screen of scrolling so its points can be read */
+.poster-flick{margin-bottom:50vh}
+.poster-mk .poster-bg img{object-position:40% 50%}
+.poster-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(23,25,23,.7) 0%,rgba(23,25,23,.12) 28%,rgba(23,25,23,.2) 50%,rgba(23,25,23,.9) 88%)}
+.poster-mk .poster-bg::after{background:linear-gradient(180deg,rgba(23,25,23,.72) 0%,rgba(23,25,23,.35) 30%,rgba(23,25,23,.5) 55%,rgba(23,25,23,.94) 86%)}
+.poster-grid{position:relative;height:100%;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-template-rows:auto 1fr auto auto;column-gap:var(--gutter);padding-top:calc(var(--nav-h) + 16px);padding-bottom:clamp(24px,4vh,48px)}
+.p-top{grid-column:1 / span 9;grid-row:1;margin:0}
+.p-no{grid-column:10 / -1;grid-row:1;justify-self:end;margin:0;font-family:var(--serif);font-style:italic;font-size:clamp(28px,2.8vw,52px);line-height:.9}
+/* the logo is the link to the app's site */
+.p-logo{grid-column:1 / span 9;grid-row:3;margin:0 0 var(--s-1);filter:drop-shadow(0 0 30px rgba(23,25,23,.5))}
+.logo-link{display:block;color:var(--paper);text-decoration:none;transition:opacity var(--t-ui) var(--ease)}
+.logo-link:hover{opacity:.86}
+.logo-flick,.logo-mk{display:block;width:100%;height:auto;fill:currentColor}
+.logo-flick{aspect-ratio:556.62/210.37}
+.logo-mk{aspect-ratio:317.67/66.38;overflow:visible}
+/* the address sits on the logo's line, at the right edge, where the eye lands next */
+.p-site{grid-column:10 / -1;grid-row:3;justify-self:end;align-self:end;margin-bottom:var(--s-1);display:inline-flex;align-items:center;gap:.45em;min-height:48px;font-family:var(--display);word-spacing:var(--d-ws);font-weight:600;font-size:clamp(18px,1.6vw,28px);letter-spacing:-.02em;color:var(--paper);text-decoration:none;background:linear-gradient(var(--acid),var(--acid)) 0 calc(100% - 6px)/100% 2px no-repeat;transition:background-size var(--t-ui) var(--ease)}
+.p-site .arrow{color:var(--acid);transition:transform var(--t-ui) var(--ease)}
+.p-site:hover .arrow,.p-site:focus-visible .arrow{transform:translate(3px,-3px)}
+.p-base{grid-column:1 / -1;grid-row:4;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:var(--gutter);align-items:start;padding-top:16px;border-top:1px solid var(--rule-d)}
+.pt-n{display:block;margin-bottom:8px;font-family:var(--text);font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--acid)}
+.pt{margin:0;font-family:var(--display);word-spacing:var(--d-ws);font-weight:600;font-size:clamp(18px,1.5vw,28px);line-height:1.1;letter-spacing:-.025em}
+.p-end{grid-column:4;justify-content:flex-end;text-align:right;padding-top:2px}
+.p-body{grid-column:1 / span 2;margin:0;max-width:44ch;font-size:clamp(16px,1.2vw,20px);line-height:1.35}
+
+/* mobile photo reel: drifts on its own, hands over to a finger, drifts on again */
+.v-reel{display:none}
+.reel{overflow-x:auto;overflow-y:hidden;scrollbar-width:none;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;margin-inline:calc(var(--margin) * -1);padding-inline:var(--margin);cursor:grab}
+.reel::-webkit-scrollbar{display:none}
+.reel:focus-visible{outline-offset:-2px}
+.reel-track{display:flex;gap:8px;width:max-content;margin:0;padding:0;list-style:none}
+.reel-track li{flex:none;width:min(78vw,560px);aspect-ratio:4/3}
+.reel-track img{pointer-events:none;-webkit-user-drag:none;user-select:none}
+
+/* ============================================================
+   ODD REQUESTS  (Soft Acid surface, set as a type poster)
+   ============================================================ */
+.odd{overflow:clip}
+.odd-top{margin-top:var(--s-2);align-items:end}
+.odd-top .display{grid-column:1 / span 9}
+.odd-top .body{grid-column:10 / -1}
+.odd-q{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gutter);row-gap:var(--s-1);margin:var(--s-2) 0 0;padding:0;list-style:none}
+.odd-q q{display:block;font-family:var(--serif);font-style:italic;font-size:clamp(32px,4vw,76px);line-height:1;letter-spacing:-.01em;quotes:"\201C" "\201D"}
+.odd-q li:nth-child(1){grid-column:1 / span 9}
+.odd-q li:nth-child(2){grid-column:4 / -1;text-align:right}
+.odd-q li:nth-child(3){grid-column:1 / span 9}
+.odd-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px;margin-top:var(--s-2)}
+.odd-foot p{margin:0;font-size:15px;font-weight:500}
+
+/* ============================================================
+   02 APPROACH  (the second light stays put while the page moves over it)
+   ============================================================ */
+.stage{position:relative;overflow:clip}
+.stage-bg{position:sticky;top:0;height:100vh;height:100dvh;overflow:hidden;pointer-events:none}
+.stage-light{position:absolute;inset:0;background:var(--carbon)}
+.stage-scrim{position:absolute;inset:0;background:linear-gradient(90deg,rgba(23,25,23,.55),rgba(23,25,23,.2) 55%,rgba(23,25,23,.45))}
+.stage-body{position:relative;margin-top:-100vh;margin-top:-100dvh}
+.verb{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gutter);align-items:end;min-height:70vh;padding-block:6vh}
+.verb:first-of-type{margin-top:clamp(24px,4vh,64px)}
+.verb-word{grid-column:1 / span 9;margin:0;font-family:var(--display);word-spacing:var(--d-ws);font-weight:700;font-size:clamp(76px,13.5vw,256px);line-height:.86;letter-spacing:-.055em;text-shadow:0 0 .2em rgba(23,25,23,.55)}
+.verb-side{grid-column:10 / -1}
+.verb.r .verb-word{grid-column:4 / -1;order:2;text-align:right}
+.verb.r .verb-side{grid-column:1 / span 3;order:1}
+.verb-side .photo{aspect-ratio:4/5}
+.verb-def{margin:18px 0 0;max-width:30ch;font-size:clamp(17px,1.2vw,21px);line-height:1.35}
+.verb-def b{display:block;margin-bottom:6px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--paper-muted)}
+.essence{display:flex;align-items:center;justify-content:center;gap:18px;margin:var(--s-2) 0 0;font-family:var(--serif);font-style:italic;font-size:clamp(36px,4.4vw,84px);line-height:1}
+.essence::before{content:"";flex:none;width:.22em;height:.22em;background:var(--acid)}
+.philosophy{margin-top:var(--s-3);align-items:start}
+.ph-title{grid-column:1 / span 6}
+.ph-title .serif-i{display:block;margin-top:22px;font-size:clamp(30px,3vw,56px);line-height:1.05}
+.ph-title .body{margin-top:32px;color:var(--paper-muted)}
+.manifesto{grid-column:7 / -1;padding-top:.6em}
+.manifesto .meta{margin-bottom:28px}
+/* one serif voice: the beliefs in roman, the closing line in the same family's italic, larger, under a short Acid rule */
+.manifesto p:not(.meta){margin:0;font-family:var(--serif);font-size:clamp(22px,1.75vw,31px);line-height:1.22}
+.manifesto p:not(.meta) + p{margin-top:.75em}
+.manifesto p.close{margin-top:1.4em;font-style:italic;font-size:clamp(32px,2.9vw,52px);line-height:1.05;letter-spacing:-.01em;color:var(--paper)}
+.manifesto p.close::before{content:"";display:block;width:56px;height:2px;margin-bottom:.55em;background:var(--acid)}
+
+/* ============================================================
+   03 ABOUT  (Through the Mark, then the story told like a feature)
+   ============================================================ */
+.through{position:relative;height:320vh;view-timeline:--through block}
+.through-surface{position:absolute;left:0;right:0;top:40%;bottom:0;pointer-events:none}
+.through-pin{position:sticky;top:0;height:100dvh;overflow:hidden;background:var(--paper)}
+.through-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:51% 50%;filter:grayscale(1) contrast(1.1)}
+/* on tall, narrow screens keep the right side, where the two walkers are */
+@media (max-aspect-ratio:1/1){.through-photo{object-position:92% 50%}}
+.through-shade{position:absolute;inset:0;z-index:1;opacity:0;background:linear-gradient(180deg,rgba(23,25,23,.55) 0%,rgba(23,25,23,0) 26%,rgba(23,25,23,0) 50%,rgba(23,25,23,.72) 100%)}
+/* the veil is a screen-sized SVG; script moves and scales the mark inside it every frame, so the edge is drawn
+   as a vector at every size (a CSS scale of 140x left Safari scaling up a low-resolution bitmap: blurry) */
+.through-veil{position:absolute;z-index:2;inset:0;width:100%;height:100%}
+.through-veil > rect{fill:var(--paper)}
+.through-intro{position:absolute;z-index:3;inset:auto 0 0 0;padding:0 var(--margin) clamp(32px,6vh,72px)}
+.through-intro .grid{align-items:end;margin-top:var(--s-1)}
+.through-intro .display{grid-column:1 / span 9}
+.through-intro .lead{grid-column:10 / -1}
+.through-outro{position:absolute;z-index:3;inset:auto 0 0 0;padding:0 var(--margin) clamp(40px,8vh,96px);color:var(--paper);opacity:0}
+.story-title{margin:0;font-family:var(--serif);font-weight:400;font-size:clamp(56px,6.4vw,124px);line-height:.92;letter-spacing:-.01em}
+@supports not (animation-timeline:view()){.through{height:auto}.through-pin{position:relative;height:clamp(420px,80vh,820px)}.through-outro{display:none}}
+
+.about-body{padding-block:var(--s-2) var(--s-3)}
+.story{align-items:start}
+.story .meta{grid-column:1 / span 3;padding-top:.5em}
+.story-head{grid-column:4 / -1}
+.story-cols{grid-column:4 / -1;margin-top:var(--s-1);columns:3;column-gap:var(--gutter)}
+.story-cols p{margin:0 0 1em;break-inside:avoid-column}
+.story-cols p:first-child{column-span:all;max-width:30ch;margin-bottom:1.4em;font-family:var(--display);word-spacing:var(--d-ws);font-weight:600;font-size:clamp(28px,2.6vw,48px);line-height:1.08;letter-spacing:-.03em}
+.a-split{margin-top:var(--s-3);align-items:end}
+.a-split .fig{grid-column:1 / span 6}
+.a-split .photo{aspect-ratio:1/1}
+.a-text{grid-column:7 / -1}
+.a-text .standfirst{margin:0 0 32px;font-family:var(--display);word-spacing:var(--d-ws);font-weight:600;font-size:clamp(26px,2.4vw,44px);line-height:1.08;letter-spacing:-.03em}
+.a-text .body{color:var(--ink-muted)}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:var(--gutter);margin:var(--s-3) 0 0;padding-top:20px;border-top:1px solid var(--carbon)}
+.fact dt{font-family:var(--display);word-spacing:var(--d-ws);font-weight:400;font-size:clamp(56px,6.4vw,124px);line-height:.9;letter-spacing:-.06em}
+.fact dd{margin:12px 0 0;font-family:var(--serif);font-style:italic;font-size:20px;line-height:1.2}
+.glossary{margin-top:var(--s-3);align-items:start}
+.glossary .display{grid-column:1 / span 6}
+.glossary ol{grid-column:7 / -1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:var(--gutter);margin:0;padding:0;list-style:none;counter-reset:g}
+.glossary li{counter-increment:g;display:grid;grid-template-columns:auto 1fr;column-gap:14px;padding:18px 0 26px;border-top:1px solid var(--rule)}
+.glossary li::before{content:counter(g,decimal-leading-zero);font-size:12px;font-weight:700;letter-spacing:.06em;padding-top:.7em;color:var(--ink-muted)}
+.glossary h3{margin:0;font-family:var(--display);word-spacing:var(--d-ws);font-weight:700;font-size:clamp(26px,2.2vw,40px);line-height:1;letter-spacing:-.035em}
+.glossary p{grid-column:2;margin:8px 0 0;color:var(--ink-muted)}
+
+/* ============================================================
+   04 CONTACT + FOOTER  (the footer waits underneath; Contact lifts off it)
+   ============================================================ */
+.end{position:relative}
+.contact{position:relative;z-index:1}
+.c-head{margin-top:var(--s-2);align-items:end}
+.c-head .display{grid-column:1 / span 9}
+.c-head .lead{grid-column:10 / -1;padding-bottom:.4em}
+.c-body{margin-top:var(--s-2);align-items:stretch}
+.c-info{grid-column:1 / span 6;display:flex;flex-direction:column;justify-content:space-between;gap:var(--s-2)}
+.ci-top .meta{padding-top:clamp(24px,2.6vw,48px)}
+.ci-base{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:var(--gutter);padding-top:16px;border-top:1px solid var(--rule)}
+.ci-base .meta{margin-bottom:10px}
+.mail{display:inline-block;margin-top:18px;font-family:var(--display);word-spacing:var(--d-ws);font-weight:700;font-size:clamp(40px,6.3vw,120px);letter-spacing:-.055em;line-height:.9;text-decoration:none}
+.mail span{display:block;width:fit-content;padding-bottom:.04em;background:linear-gradient(var(--acid),var(--acid)) 0 86%/100% .14em no-repeat;transition:background-size var(--t-ui) var(--ease)}
+.mail:hover span{background-size:100% .5em}
+.socials{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.socials a{display:inline-flex;align-items:center;gap:.5em;min-height:40px;text-decoration:none;font-weight:500}
+.socials a:hover .arrow{transform:translate(2px,-2px)}
+.based{margin:0;max-width:34ch;font-size:15px;color:var(--ink-muted)}
+/* the form is a sheet of its own: a Carbon panel set like a letter */
+.c-panel{grid-column:7 / -1;position:relative;overflow:hidden;isolation:isolate;padding:clamp(24px,2.6vw,48px)}
+/* fourth light (Wayglim export 3), kept faint and only inside the panel; the scrim keeps typing legible */
+.cp-light{position:absolute;inset:0;z-index:-2;opacity:.42;background:var(--carbon);pointer-events:none}
+.cp-scrim{position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(180deg,rgba(23,25,23,.35) 0%,rgba(23,25,23,.62) 45%,rgba(23,25,23,.7) 100%)}
+.cp-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px;padding-bottom:16px;border-bottom:1px solid var(--rule-d)}
+.cp-to{margin:0;font-family:var(--serif);font-style:italic;font-size:clamp(20px,1.6vw,28px);line-height:1}
+.cp-to .muted{margin-right:.4em;font-family:var(--text);font-style:normal;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:clamp(22px,1.9vw,32px) var(--gutter);margin-top:clamp(28px,2.6vw,44px)}
+.cp-label{display:flex;align-items:baseline;gap:12px;font-size:14px;font-weight:700}
+.cp-label .n{font-size:12px;letter-spacing:.06em;color:var(--acid)}
+.cp-label small{font-weight:400;color:var(--paper-muted);font-size:14px}
+.topics{grid-column:1 / -1;margin:0;padding:0;border:0;min-width:0}
+.topics legend{padding:0;margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{position:relative;cursor:pointer}
+.chip input{position:absolute;opacity:0;width:1px;height:1px}
+.chip span{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--rule-d);font-size:15px;font-weight:500;transition:background-color var(--t-ui) var(--ease),border-color var(--t-ui) var(--ease),color var(--t-ui) var(--ease)}
+.chip:hover span{border-color:var(--paper)}
+.chip input:checked + span{background:var(--acid);border-color:var(--acid);color:var(--carbon)}
+.chip input:focus-visible + span{outline:2px solid var(--paper);outline-offset:3px}
+.field{display:flex;flex-direction:column;gap:6px}
+.field.full{grid-column:1 / -1}
+.field input,.field textarea{width:100%;min-height:52px;padding:12px 0;background:transparent;border:0;border-bottom:1px solid rgba(245,245,243,.42);border-radius:0;font-size:19px;color:var(--paper);transition:border-color var(--t-ui) var(--ease),box-shadow var(--t-ui) var(--ease)}
+.field textarea{min-height:104px;resize:vertical;line-height:1.45}
+.field input::placeholder{color:var(--paper-muted)}
+.field input:hover,.field textarea:hover{border-bottom-color:var(--paper)}
+.field input:focus,.field textarea:focus{outline:none;border-bottom-color:var(--acid);box-shadow:0 1px 0 0 var(--acid)}
+.field .err{min-height:1.3em;margin:0;font-size:14px;font-weight:500;color:#FF9C85}
+/* phone: country code picker */
+.tel-field{position:relative}
+.tel-row{display:flex;align-items:stretch;gap:12px}
+.tel-row input{flex:1;min-width:0}
+.cc-btn{display:inline-flex;align-items:center;gap:8px;min-height:52px;padding:12px 2px 12px 0;background:transparent;border:0;border-bottom:1px solid rgba(245,245,243,.42);border-radius:0;font-size:19px;color:var(--paper);cursor:pointer;white-space:nowrap;transition:border-color var(--t-ui) var(--ease)}
+.cc-btn:hover{border-bottom-color:var(--paper)}
+.cc-btn:focus-visible,.cc-btn[aria-expanded="true"]{outline:none;border-bottom-color:var(--acid);box-shadow:0 1px 0 0 var(--acid)}
+.cc-btn .chev{width:10px;height:10px;opacity:.7;transition:transform var(--t-ui) var(--ease)}
+.cc-btn[aria-expanded="true"] .chev{transform:rotate(180deg)}
+.flag{display:block;width:22px;height:16px;object-fit:cover;border-radius:2px;box-shadow:0 0 0 1px rgba(245,245,243,.18);flex:none;background:rgba(245,245,243,.12)}
+.cc-pop{position:absolute;left:0;right:0;top:calc(100% - 22px);z-index:20;background:var(--carbon);border:1px solid var(--rule-d);box-shadow:0 18px 40px rgba(0,0,0,.45)}
+.cc-pop[hidden]{display:none}
+.field .cc-search{display:block;width:100%;min-height:0;padding:12px 14px;background:transparent;border:0;border-bottom:1px solid var(--rule-d);font-size:16px;color:var(--paper);box-shadow:none}
+.field .cc-search::placeholder{color:var(--paper-muted)}
+.field .cc-search:hover{border-bottom-color:var(--rule-d)}
+.field .cc-search:focus{outline:none;border-bottom-color:var(--acid);box-shadow:none}
+.cc-list{list-style:none;margin:0;padding:4px 0;max-height:240px;overflow-y:auto;overscroll-behavior:contain}
+.cc-list li{display:flex;align-items:center;gap:12px;padding:9px 14px;font-size:16px;cursor:pointer}
+.cc-list li .nm{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cc-list li .dc{color:var(--paper-muted);font-variant-numeric:tabular-nums}
+.cc-list li[aria-selected="true"]{color:var(--acid)}
+.cc-list li.is-active{background:rgba(245,245,243,.08)}
+.cc-list .none{color:var(--paper-muted);cursor:default}
+.field[data-invalid] input,.field[data-invalid] textarea{border-bottom-color:#FF9C85;box-shadow:0 1px 0 0 #FF9C85}
+.form-foot{grid-column:1 / -1;display:flex;flex-wrap:wrap;justify-content:flex-end;padding-top:8px}
+.form-err{flex-basis:100%;margin:0;text-align:right;font-size:14px;font-weight:500;color:#FF9C85}
+.form-err:not(:empty){margin-top:12px}
+.form-done{display:none;padding-top:clamp(28px,2.6vw,44px)}
+.form-done .h3{margin:0 0 12px;font-family:var(--display);word-spacing:var(--d-ws);font-weight:600;font-size:clamp(28px,2.5vw,46px);letter-spacing:-.03em}
+.is-sent .form{display:none}
+.is-sent .form-done{display:block}
+
+.footer{position:sticky;bottom:0;z-index:0;min-height:100vh;min-height:100dvh;display:flex;overflow:hidden}
+.footer-light{position:absolute;inset:0;background:var(--carbon);pointer-events:none}
+.footer-scrim{position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(23,25,23,.82) 0%,rgba(23,25,23,0) 32%,rgba(23,25,23,0) 66%,rgba(23,25,23,.86) 100%)}
+.footer > .wrap{position:relative;z-index:1;display:flex;flex-direction:column;justify-content:space-between;gap:48px;padding-block:calc(var(--nav-h) + 32px) 28px}
+.f-sign{align-items:start}
+.f-sign svg{grid-column:1 / span 3;width:clamp(150px,13vw,240px);height:auto;aspect-ratio:403.07/172.12;fill:var(--paper)}
+.f-sign .display{grid-column:6 / -1;justify-self:end;text-align:right;font-size:clamp(48px,6.2vw,120px)}
+.f-sign .display .muted{display:block;margin-top:14px;font-family:var(--text);font-style:normal;font-size:16px;letter-spacing:0}
+.f-cols{align-items:start;font-size:15px}
+.f-cols > div:nth-child(1){grid-column:1 / span 3}
+.f-cols > div:nth-child(2){grid-column:4 / span 3}
+.f-cols > div:nth-child(3){grid-column:7 / span 3}
+.f-cols > div:nth-child(4){grid-column:10 / -1;justify-self:end;text-align:right}
+.f-cols ul{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:4px}
+.f-cols a{text-decoration:none}
+.f-cols a:hover{text-decoration:underline;text-underline-offset:4px}
+.f-cols .meta{color:var(--paper-muted)}
+.f-base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px;padding-top:16px;border-top:1px solid var(--rule-d);font-size:13px;color:var(--paper-muted)}
+.f-base p{margin:0}
+.f-base a{text-decoration:none}
+.f-base a:hover{color:var(--paper)}
+
+/* grid overlay (press G): the 12 columns, with the four module lines drawn stronger */
+.gridlines{position:fixed;inset:0;z-index:95;pointer-events:none;display:none}
+.gridlines.is-on{display:block}
+.gridlines .wrap,.gridlines .grid{height:100%}
+.gridlines .grid span{background:rgba(214,92,48,.07);box-shadow:inset 1px 0 0 rgba(214,92,48,.18)}
+.gridlines .grid span:nth-child(3n+1){box-shadow:inset 2px 0 0 rgba(214,92,48,.85)}
+.gridlines .grid span:last-child{box-shadow:inset 1px 0 0 rgba(214,92,48,.18),inset -2px 0 0 rgba(214,92,48,.85)}
+@media (max-width:1024px){
+  .gridlines .grid span:nth-child(3n+1){box-shadow:inset 1px 0 0 rgba(214,92,48,.18)}
+  .gridlines .grid span:nth-child(1),.gridlines .grid span:nth-child(7){box-shadow:inset 2px 0 0 rgba(214,92,48,.85)}
+}
+
+/* film grain over everything (fixed, never scrolls) */
+.grain{position:fixed;inset:0;z-index:45;pointer-events:none;opacity:.06;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* ============================================================
+   MOTION  (each move has a reason; all of it is off under reduced motion)
+   ============================================================ */
+@media (prefers-reduced-motion:no-preference){
+  /* cover: the light fades up, the headline rises out of its line */
+  .js .hero-bg{opacity:0;transition:opacity 1800ms var(--ease)}
+  .js .is-loaded .hero-bg{opacity:1}
+  .js .hero-line > span{transform:translateY(160%);transition:transform 1200ms var(--ease-out) 200ms}
+  .js .is-loaded .hero-line > span{transform:none}
+  .js .is-loaded .hero-line.l2 > span{transition-delay:340ms}
+  .js .hero-fade{opacity:0;transform:translateY(14px);transition:opacity 900ms var(--ease) 800ms,transform 900ms var(--ease) 800ms}
+  .js .is-loaded .hero-fade{opacity:1;transform:none}
+
+  /* blocks settle in; photographs open like a curtain; headings rise out of a mask */
+  .js [data-reveal]{opacity:0;transform:translateY(24px);transition:opacity var(--t-reveal) var(--ease),transform var(--t-reveal) var(--ease)}
+  .js [data-reveal].is-in{opacity:1;transform:none}
+  .js [data-reveal="2"]{transition-delay:120ms}
+  .js [data-reveal="3"]{transition-delay:240ms}
+  .js [data-reveal] > .photo{clip-path:inset(100% 0 0 0);transition:clip-path 1300ms var(--ease-out)}
+  .js [data-reveal].is-in > .photo{clip-path:inset(0 0 0 0)}
+  .js [data-reveal] > .photo img{transform:scale(1.14);transition:transform 1800ms var(--ease-out)}
+  .js [data-reveal].is-in > .photo img{transform:none}
+  .js .rise{display:block;clip-path:inset(-.34em -.2em -.3em -.12em)}
+  .js .rise > span{display:block;transform:translateY(150%);transition:transform 1100ms var(--ease-out)}
+  .js .is-in .rise > span,.js .rise.is-in > span{transform:none}
+
+    @supports (animation-timeline:view()){
+    /* the cover sinks back as the next page slides over it */
+    .hero-in{animation:cover-sink linear both;animation-timeline:scroll(root);animation-range:0px 100vh}
+    /* odd requests arrive from either side */
+    .odd-q li:nth-child(odd){animation:in-l linear both;animation-timeline:view();animation-range:entry 0% cover 40%}
+    .odd-q li:nth-child(even){animation:in-r linear both;animation-timeline:view();animation-range:entry 0% cover 40%}
+    /* over the light: each verb slides in from its own side, its photograph from the other */
+    .verb .verb-word{animation:in-l linear both;animation-timeline:view();animation-range:entry 0% cover 42%}
+    .verb .verb-side{animation:in-r linear both;animation-timeline:view();animation-range:entry 10% cover 46%}
+    .verb.r .verb-word{animation-name:in-r}
+    .verb.r .verb-side{animation-name:in-l}
+    .manifesto p:not(.meta){animation:line-focus linear both;animation-timeline:view();animation-range:entry 10% cover 38%}
+    /* Through the Mark */
+    .through-intro{animation:t-out linear both;animation-timeline:--through;animation-range:contain 0% contain 16%}
+    .through-shade{animation:t-in linear both;animation-timeline:--through;animation-range:contain 50% contain 80%}
+    .through-outro{animation:t-rise linear both;animation-timeline:--through;animation-range:contain 70% contain 90%}
+    .story-head{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+    .story-cols{margin-top:0}
+  }
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .through{height:auto}.through-pin{position:relative;height:clamp(420px,80vh,820px)}.through-outro{display:none}
+  *,*::before,*::after{transition-duration:1ms !important;animation-duration:1ms !important}
+}
+@keyframes cover-sink{to{opacity:.28;transform:scale(.965) translateY(-3vh)}}
+@keyframes in-l{from{opacity:0;transform:translateX(-22vw)}to{opacity:1;transform:none}}
+@keyframes in-r{from{opacity:0;transform:translateX(22vw)}to{opacity:1;transform:none}}
+@keyframes line-focus{from{opacity:.18}to{opacity:1}}
+@keyframes t-out{to{opacity:0;transform:translateY(-40px)}}
+@keyframes t-in{to{opacity:1}}
+@keyframes t-rise{from{opacity:0;transform:translateY(32px)}to{opacity:1;transform:none}}
+
+/* ============================================================
+   RESPONSIVE  (recomposed, not squeezed)
+   ============================================================ */
+@media (max-width:1024px){
+  .nav-links li:not(:nth-last-child(-n+3)){display:none}
+  .menu-btn{display:inline-flex}
+  .nav-links li:has(> .menu-btn){display:list-item}
+  .nav .menu-btn{padding-right:0}
+
+  .hero-side{grid-column:7 / -1}
+  .opener .display,.opener .lead,.odd-top .display,.odd-top .body,.c-head .display,.c-head .lead,.through-intro .display,.through-intro .lead{grid-column:1 / -1}
+  .opener .lead,.odd-top .body,.c-head .lead,.through-intro .lead{grid-column:7 / -1;margin-top:var(--s-1)}
+  .v-list{grid-column:1 / -1}
+  .v-row{grid-template-columns:minmax(0,1fr)}
+  .v-row > .v-num,.v-row > div{grid-column:1 / -1}
+  .v-num{padding-bottom:8px}
+  .runhead > :nth-child(2){grid-column:7 / span 3}
+  .v-aside{display:none}
+  .v-photo{display:block;aspect-ratio:16/10;margin-top:24px}
+  .venture.is-active h3{transform:none}
+  .v-list .v-reel{display:block;margin-top:24px}
+  .p-logo{grid-column:1 / -1;margin-bottom:16px}
+  .p-site{grid-column:1 / -1;grid-row:4;justify-self:start;margin-bottom:var(--s-1)}
+  .poster-grid{grid-template-rows:auto 1fr auto auto auto}
+  .p-base{grid-row:5;grid-template-columns:repeat(2,minmax(0,1fr));row-gap:16px}
+  .p-body{grid-column:1 / -1}
+  .p-end{grid-column:auto}
+  .verb-word,.verb.r .verb-word{grid-column:1 / -1}
+  .verb-side,.verb.r .verb-side{grid-column:1 / span 6;order:2;margin-top:var(--s-1)}
+  .verb.r .verb-side{grid-column:7 / -1}
+  .ph-title,.manifesto{grid-column:1 / -1}
+  .manifesto{margin-top:var(--s-2)}
+  .story .meta,.story-head,.story-cols{grid-column:1 / -1}
+  .story-head{margin-top:var(--s-1)}
+  .a-split .fig{grid-column:1 / span 6}
+  .a-text{grid-column:7 / -1}
+  .facts{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:var(--s-1)}
+  .story-cols{columns:2}
+  .glossary .display,.glossary ol{grid-column:1 / -1}
+  .glossary ol{margin-top:var(--s-1)}
+  .c-info{grid-column:1 / -1}
+  .c-panel{grid-column:1 / -1;margin-top:var(--s-2)}
+  .f-sign svg{grid-column:1 / span 6}
+  .f-sign .display{grid-column:1 / -1;justify-self:start;text-align:left;margin-top:40px}
+  .f-cols > div:nth-child(1),.f-cols > div:nth-child(2){grid-column:span 6}
+  .f-cols > div:nth-child(3),.f-cols > div:nth-child(4){grid-column:span 6;justify-self:start;text-align:left;margin-top:32px}
+  /* narrow footer: one full field of light; the bar goes clear and white, the big logo takes the top line */
+  .nav.on-footer{background:transparent !important;color:var(--paper)}
+  .nav.on-footer .nav-mark{opacity:0;pointer-events:none}
+  .nav .lang{transition:opacity var(--t-ui) var(--ease),visibility var(--t-ui)}
+  .nav.on-footer .lang{opacity:0;visibility:hidden}
+  .footer > .wrap{padding-top:clamp(14px,2.4vw,24px)}
+  .f-sign svg{width:clamp(150px,22vw,220px)}
+  .f-sign .display{text-shadow:0 0 28px rgba(23,25,23,.55)}
+  .footer-scrim{background:linear-gradient(180deg,rgba(23,25,23,.18) 0%,rgba(23,25,23,0) 30%,rgba(23,25,23,.12) 60%,rgba(23,25,23,.72) 100%)}
+}
+@media (max-width:720px){
+  :root{--nav-h:64px}
+  .nav .btn{display:none}
+  .nav-links li:has(> .btn){display:none}
+  .hero-in{display:flex;flex-direction:column;padding-top:14px}
+  .hero-logo{width:120px}
+  .hero-meta{display:flex;flex-direction:column;gap:4px;margin-top:24px}
+  .hero-side{margin-top:32px}
+  .hero-ctas{justify-content:space-between}
+  .hero-title{margin-top:auto;font-size:clamp(44px,13.4vw,96px)}
+  .hero-line.l2{padding-left:0}
+  .runhead > :nth-child(2){grid-column:7 / -1}
+  .opener .lead,.odd-top .body,.c-head .lead,.through-intro .lead{grid-column:1 / -1}
+  .runhead > :nth-child(3){display:none}
+  .v-row{grid-template-columns:minmax(0,1fr)}
+  .v-row > .v-num,.v-row > div{grid-column:1 / -1}
+  .v-num{padding-bottom:8px}
+  .poster{position:relative;height:auto;min-height:100svh} .poster-flick{margin-bottom:0}
+  .poster-grid{height:auto;min-height:100svh}
+  .p-base{grid-template-columns:minmax(0,1fr);row-gap:12px}
+  .p-end{justify-content:flex-start;text-align:left}
+  .pt{font-size:18px}
+  .odd-q li:nth-child(n){grid-column:1 / -1}
+  .verb{min-height:0;padding-block:8vh}
+  .verb-side,.verb.r .verb-side{grid-column:1 / -1}
+  .verb.r .verb-word{text-align:left}
+  .essence{justify-content:flex-start}
+  .story-cols{columns:1}
+  .a-split .fig,.a-text{grid-column:1 / -1}
+  .a-text{margin-top:var(--s-1)}
+  .glossary ol{grid-template-columns:1fr}
+  .form{grid-template-columns:1fr}
+  .c-panel{margin-inline:calc(var(--margin) * -1)}
+  .form-foot .btn{width:100%;justify-content:space-between}
+  /* lvh, not svh: with Safari's toolbar tucked away a 100svh footer left a strip of Contact above it, under the bar */
+  .footer{position:relative;min-height:100vh;min-height:100lvh}
+  .f-cols > div:nth-child(1),.f-cols > div:nth-child(2){display:none}
+  .f-cols > div:nth-child(n){grid-column:span 6;margin-top:0}
+  .f-base{flex-direction:column}
+}
+</style>
+</head>
+
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="logomark" viewBox="1204.61 429.19 403.07 121.63"><path fill-rule="evenodd" d="M 1523.195312 457.625 C 1521.007812 459.351562 1519.027344 461.332031 1516.820312 463.433594 C 1516.285156 463.941406 1515.703125 464.476562 1514.972656 464.570312 C 1513.730469 464.722656 1513.460938 456.347656 1513.421875 455.191406 C 1513.195312 445.792969 1515.496094 434.066406 1525.628906 430.609375 C 1529.796875 429.191406 1534.183594 430.308594 1536.867188 433.238281 C 1539.964844 436.621094 1540.527344 441.359375 1538.511719 445.398438 C 1536.453125 449.511719 1532.605469 452.242188 1528.558594 454.207031 C 1526.546875 455.183594 1524.820312 456.335938 1523.195312 457.625 Z M 1523.195312 457.625"></path><path fill-rule="evenodd" d="M 1590.535156 502.496094 C 1580.894531 505.40625 1571.503906 501.96875 1563.296875 496.511719 L 1554.238281 490.484375 C 1550.632812 488.101562 1546.839844 486.324219 1542.679688 485.21875 C 1531.871094 482.34375 1521.769531 487.226562 1514.726562 495.453125 C 1504.933594 506.898438 1501.507812 522.097656 1493.320312 534.566406 C 1490.285156 539.179688 1486.25 543.667969 1480.785156 545.320312 C 1477.246094 546.390625 1473.660156 546.023438 1470.410156 544.265625 C 1462.796875 540.171875 1458.804688 530.933594 1455.039062 523.300781 L 1449.226562 511.5625 C 1448.015625 509.105469 1445.519531 505.753906 1443.085938 506.476562 C 1441.707031 506.878906 1440.503906 507.949219 1439.914062 509.246094 L 1436.835938 516.050781 C 1433.539062 524.425781 1429.144531 535.46875 1422.488281 541.273438 C 1414.300781 548.40625 1404.167969 546.8125 1396.574219 539.667969 C 1391.25 534.652344 1388.011719 527.574219 1385.25 520.8125 L 1381.015625 510.445312 C 1379.398438 506.492188 1377.269531 502.898438 1374.394531 499.789062 C 1369.136719 494.117188 1362.066406 493.414062 1355.824219 497.921875 C 1353.214844 499.808594 1350.988281 501.96875 1349.128906 504.617188 L 1339.863281 517.855469 C 1336.453125 522.738281 1333.207031 527.527344 1329.207031 531.890625 C 1326.117188 535.261719 1322.894531 538.164062 1319.082031 540.605469 C 1303.101562 550.820312 1291.1875 543.617188 1275.039062 539.882812 C 1259.886719 536.371094 1243.726562 537.132812 1229.03125 542.285156 C 1224.984375 543.703125 1220.984375 545.335938 1216.789062 546.265625 C 1213.832031 546.925781 1208.101562 548.257812 1206.375 544.6875 C 1204.609375 541.046875 1209.503906 536.691406 1211.644531 534.277344 C 1214.5625 530.972656 1217.820312 527.957031 1221.285156 525.226562 C 1228.289062 519.714844 1236.121094 515.347656 1244.175781 511.582031 C 1251.003906 508.390625 1258.007812 505.628906 1265.039062 502.933594 L 1284.003906 495.667969 C 1289.507812 493.566406 1296.222656 490.175781 1298.773438 484.964844 C 1300.558594 481.351562 1299.6875 477.378906 1296.832031 474.578125 C 1290.898438 468.738281 1280.636719 467.894531 1272.4375 469.257812 C 1265.320312 470.4375 1258.777344 472.777344 1252.28125 475.847656 C 1249.839844 477.003906 1247.566406 478.242188 1244.992188 478.9375 C 1241.59375 479.855469 1238.015625 478.109375 1237.070312 474.738281 C 1236.542969 472.898438 1236.9375 470.824219 1238 469.210938 C 1239.714844 466.589844 1241.894531 464.476562 1244.289062 462.394531 C 1251.613281 456.035156 1259.726562 450.910156 1268.71875 447.277344 C 1285.714844 440.402344 1308.992188 439.144531 1323.890625 450.496094 C 1332.292969 456.917969 1335.816406 467.566406 1332.5 477.667969 C 1330.71875 483.085938 1327.300781 487.613281 1322.894531 491.238281 C 1314.753906 497.929688 1305.421875 500.316406 1295.507812 502.953125 L 1280.089844 507.058594 C 1277.019531 507.882812 1274.230469 508.964844 1271.265625 510.128906 C 1270.683594 510.363281 1270.164062 510.980469 1269.894531 511.714844 C 1273.527344 511.742188 1276.871094 512.042969 1280.445312 512.757812 C 1291.976562 515.074219 1302.492188 517.039062 1314.171875 514.980469 C 1323.65625 513.292969 1331.730469 508.636719 1337.890625 501.253906 C 1340.914062 497.640625 1343.515625 493.929688 1346.117188 489.960938 C 1349.335938 485.050781 1352.460938 480.296875 1356.058594 475.667969 C 1358.453125 472.597656 1361.015625 469.933594 1364.207031 467.714844 C 1374.460938 460.570312 1386.480469 459.988281 1396.226562 468.308594 C 1399.285156 470.917969 1401.550781 474.109375 1403.425781 477.679688 L 1409.164062 490.230469 C 1411.445312 495.226562 1414.253906 502.371094 1418.9375 504.710938 C 1421.296875 505.882812 1423.933594 505.394531 1425.660156 503.359375 C 1426.695312 502.128906 1427.5 500.570312 1427.914062 498.945312 L 1430.710938 487.941406 L 1433.058594 478.65625 C 1433.847656 475.527344 1435.246094 472.683594 1437.125 470.101562 C 1441.378906 464.289062 1448.121094 462.898438 1454.203125 467.023438 C 1456.710938 468.722656 1458.898438 470.757812 1460.503906 473.339844 L 1466.578125 483.085938 C 1470.871094 490.832031 1474.832031 504.351562 1486.25 499.199219 C 1495.320312 495.09375 1501.996094 483.472656 1509.074219 476.664062 C 1517.375 468.675781 1526.585938 461.464844 1537.121094 456.675781 C 1555.410156 448.367188 1584.996094 447.3125 1599.511719 463.640625 C 1602.636719 467.171875 1604.636719 471.414062 1605.503906 475.808594 C 1607.679688 486.851562 1602.695312 498.8125 1590.535156 502.496094 Z M 1590.535156 502.496094"></path></symbol>
+  <symbol id="flick-logotype" viewBox="0 0 556.62 210.37"><path d="M30.53,49.3l74.85-.32.22,51.89c-7.24-8.08-17.4-11.64-42.89-11.54l-9.7.04.14,35.39,52.53-.22.16,39.41-52.53.22.18,42.83-52.99.22L0,83.25c-.1-23.9,7.08-33.85,30.53-33.95Z"></path><path d="M124.96,48.92l14.84-.06c17.1-.08,31.03,13.74,31.09,30.83l.54,126.84-45.81.2s-.66-157.81-.66-157.81Z"></path><path d="M242.4,91.69c-.04-4.9-4.8-8.28-9.46-6.82-5.14,1.58-10.82,2.42-16.5,2.44-5.68.02-11.42-.78-16.6-2.38-4.62-1.42-9.32,1.98-9.3,6.82l.5,114.72,51.85-.22-.48-114.54v-.02Z"></path><path d="M255.4,144.18c-.16-39.01,27.9-66.63,70.73-66.81,8.52-.04,15.9,1.06,21.68,2.54,4.22,1.08,7.2,4.82,7.26,9.18l.46,44.57c-7.22-11.12-12.48-15.98-23.68-15.94-17.58.08-27,12.36-26.94,26.56.06,14.2,11.6,26.4,25.56,26.34,10.56-.04,16.4-4.78,24.26-15.08.18-.24.56-.12.56.18l.18,42.65c0,4.38-2.94,8.18-7.18,9.3-5.76,1.52-13.12,2.66-21.62,2.7-42.83.18-71.13-27.2-71.29-66.21l.02.02Z"></path><path d="M415.81,141.02l.28,64.47-44.15.18-.66-157.81,33.73-.14c5.76-.02,10.46,4.62,10.48,10.4l.28,67.79,22.8-44.51,45.97-.2-27.98,46.11,31.89,77.87-38.87.16c-6.42.02-12.16-4-14.32-10.04l-19.42-54.29h-.02Z"></path><path d="M556.62,183.51c.06,15.32-11.16,25.96-27.38,26.04-16.24.06-27.56-10.48-27.62-25.82-.08-15.1,11.16-25.74,27.38-25.8,16.24-.08,27.54,10.48,27.62,25.58Z"></path><path d="M554.96,57.71v.42c.2,53.83-7.36,80.35-25.98,92.58-18.98-12.1-26.54-38.45-26.76-92.78-.02-5.84,4.7-10.62,10.54-10.64l31.57-.14c5.86-.02,10.62,4.7,10.64,10.56Z"></path><path d="M246.19,44.91c0,5.16-1.34,10.32-4.01,14.84-1.31,2.22-2.93,4.27-4.78,6.07-5.26,5.13-12.45,8.29-20.38,8.29-16,0-28.99-12.86-29.2-28.81,0-.13,0-.26,0-.39s0-.26,0-.39c.13-13.84,7.22-26.03,17.94-33.21,1.01,1.92,2.17,3.74,3.47,5.46,1.46,1.94,3.09,3.74,4.88,5.39.37-2.2.92-4.35,1.63-6.41,1.32-3.85,3.21-7.44,5.56-10.66,1.32-1.81,2.78-3.51,4.38-5.07.18,1.53.45,3.04.79,4.51,1.52,6.44,4.63,12.35,8.97,17.34,3.1,3.56,6.23,6.69,8.21,11.07,1.71,3.8,2.56,7.9,2.57,11.99Z"></path></symbol>
+  <symbol id="marklings-wordmark" viewBox="53.76 66 317.67 66.38"><path d="M55.77,109.56v-26.68s8.46,0,8.46,0v3.68h1.23c.59-1.14,1.57-2.13,2.93-2.97,1.36-.84,3.16-1.26,5.39-1.26,2.41,0,4.34.47,5.8,1.4,1.46.93,2.57,2.15,3.34,3.65h1.23c.77-1.46,1.86-2.66,3.28-3.62,1.41-.96,3.41-1.43,6-1.43,2.09,0,3.99.44,5.7,1.33,1.71.89,3.07,2.23,4.09,4.03,1.02,1.8,1.54,4.06,1.54,6.79v22.25h-8.6v-21.63c0-1.86-.48-3.26-1.43-4.2s-2.3-1.4-4.03-1.4c-1.96,0-3.47.63-4.54,1.88-1.07,1.25-1.6,3.04-1.6,5.36v19.99h-8.6v-21.63c0-1.86-.48-3.26-1.43-4.2s-2.3-1.4-4.03-1.4c-1.96,0-3.47.63-4.54,1.88-1.07,1.25-1.6,3.04-1.6,5.36v19.99h-1.43c-3.96,0-7.17-3.21-7.17-7.17Z"></path><path d="M124.55,117.68c-2.41,0-4.57-.42-6.48-1.26-1.91-.84-3.42-2.07-4.54-3.68-1.11-1.61-1.67-3.58-1.67-5.9s.56-4.26,1.67-5.83c1.11-1.57,2.66-2.75,4.64-3.55s4.24-1.2,6.79-1.2h9.28v-1.91c0-1.59-.5-2.9-1.5-3.92s-2.59-1.54-4.78-1.54-3.73.49-4.78,1.47c-1.05.98-1.73,2.24-2.05,3.79l-7.92-2.66c.55-1.73,1.42-3.31,2.63-4.74,1.21-1.43,2.82-2.59,4.84-3.48,2.02-.89,4.49-1.33,7.4-1.33,4.46,0,7.98,1.11,10.58,3.34s3.89,5.46,3.89,9.69v12.62c0,1.37.64,2.05,1.91,2.05h2.73v1.37c0,3.17-2.57,5.73-5.73,5.73h0c-1.68,0-3.07-.41-4.16-1.23s-1.64-1.91-1.64-3.27v-.07h-1.3c-.18.54-.59,1.26-1.23,2.15-.64.89-1.64,1.67-3,2.35s-3.23,1.02-5.6,1.02ZM126.06,110.72c2.41,0,4.38-.67,5.9-2.01,1.52-1.34,2.29-3.13,2.29-5.36v-.68h-8.67c-1.59,0-2.84.34-3.75,1.02-.91.68-1.36,1.64-1.36,2.87s.48,2.23,1.43,3c.96.77,2.34,1.16,4.16,1.16Z"></path><path d="M153.8,116.73v-33.85h8.46v3.82h1.23c.5-1.36,1.33-2.37,2.49-3s2.51-.96,4.06-.96h4.09v3.41c0,2.34-1.89,4.23-4.23,4.23h0c-2.18,0-3.98.58-5.39,1.74s-2.12,2.95-2.12,5.36v19.24h-8.6Z"></path><path d="M180.09,116.73v-47.77h8.6v26.41h1.23l8.21-9.16c1.9-2.12,4.61-3.33,7.45-3.33h6.72l-15.63,16.38,16.17,17.47h-8.05c-1.91,0-3.72-.82-4.99-2.25l-9.89-11.19h-1.23v13.44h-8.6Z"></path><path d="M241.76,78.92c-1.55,0-2.85-.5-3.92-1.5-1.07-1-1.6-2.32-1.6-3.96s.53-2.96,1.6-3.96c1.07-1,2.38-1.5,3.92-1.5s2.91.5,3.96,1.5c1.05,1,1.57,2.32,1.57,3.96s-.52,2.96-1.57,3.96c-1.05,1-2.37,1.5-3.96,1.5ZM237.46,116.73v-33.85h8.6v29.97c0,2.14-1.73,3.87-3.87,3.87h-4.73Z"></path><path d="M255.61,112.25v-29.37h8.46v4.44h1.23c.55-1.18,1.57-2.31,3.07-3.38,1.5-1.07,3.78-1.6,6.82-1.6,2.64,0,4.95.6,6.93,1.81,1.98,1.21,3.51,2.87,4.61,4.98,1.09,2.12,1.64,4.58,1.64,7.4v20.2h-8.6v-19.52c0-2.55-.63-4.46-1.88-5.73-1.25-1.27-3.04-1.91-5.36-1.91-2.64,0-4.69.88-6.14,2.63-1.46,1.75-2.18,4.2-2.18,7.34v17.2h-4.12c-2.47,0-4.48-2-4.48-4.48Z"></path><path d="M296.01,99.94v-1.09c0-3.55.7-6.58,2.12-9.11,1.41-2.52,3.28-4.46,5.63-5.8,2.34-1.34,4.9-2.01,7.68-2.01,3.09,0,5.44.55,7.03,1.64,1.6,1.09,2.76,2.23,3.48,3.41h1.23v-4.09h8.46v39.85c0,2.32-.68,4.17-2.05,5.56-1.37,1.39-3.19,2.08-5.46,2.08h-22.66v-.92c0-3.64,2.95-6.59,6.59-6.59h13.06c1.27,0,1.91-.68,1.91-2.05v-8.8h-1.23c-.46.73-1.09,1.47-1.91,2.22s-1.91,1.38-3.28,1.88c-1.36.5-3.09.75-5.18.75-2.77,0-5.33-.67-7.68-2.01-2.34-1.34-4.22-3.27-5.63-5.8-1.41-2.52-2.12-5.56-2.12-9.11ZM313.88,109.36c2.64,0,4.84-.84,6.62-2.53,1.77-1.68,2.66-4.05,2.66-7.1v-.68c0-3.09-.88-5.47-2.63-7.13-1.75-1.66-3.97-2.49-6.65-2.49s-4.85.83-6.62,2.49c-1.78,1.66-2.66,4.04-2.66,7.13v.68c0,3.05.89,5.41,2.66,7.1,1.77,1.69,3.98,2.53,6.62,2.53Z"></path><path d="M355.24,117.69c-4.41,0-8.03-.96-10.85-2.87-2.82-1.91-4.53-4.64-5.12-8.19l2.91-.75c2.49-.64,4.96.44,6.59,2.43,0,0,.01.02.02.03.75.91,1.68,1.56,2.8,1.94,1.11.39,2.33.58,3.65.58,2,0,3.48-.35,4.43-1.06.96-.71,1.43-1.58,1.43-2.63s-.46-1.85-1.37-2.42c-.91-.57-2.37-1.03-4.37-1.4l-1.91-.34c-2.37-.45-4.53-1.08-6.48-1.88-1.96-.8-3.53-1.9-4.71-3.31-1.18-1.41-1.78-3.23-1.78-5.46,0-3.37,1.23-5.95,3.69-7.74,2.46-1.8,5.69-2.7,9.69-2.7,3.78,0,6.91.84,9.42,2.52s4.14,3.89,4.91,6.62l-2.17.67c-2.55.78-5.48.45-7.4-1.4-.19-.19-.4-.35-.62-.5-1.11-.73-2.49-1.09-4.13-1.09s-2.89.28-3.75.85c-.87.57-1.3,1.35-1.3,2.35,0,1.09.45,1.9,1.37,2.42.91.52,2.14.92,3.68,1.2l1.91.34c2.55.45,4.86,1.06,6.93,1.81,2.07.75,3.71,1.82,4.91,3.21,1.21,1.39,1.81,3.26,1.81,5.63,0,3.55-1.29,6.29-3.85,8.22-2.57,1.94-6.02,2.9-10.34,2.9Z"></path><path d="M219.07,68.96h8.66v47.77h-4.95c-2.05,0-3.71-1.66-3.71-3.71v-44.06h0Z"></path></symbol>
+  <symbol id="logo-primary" viewBox="312.62 399.19 403.07 172.12"><path fill-rule="evenodd" d="M 635.011719 569.015625 C 630.414062 571.191406 625.203125 571.3125 620.613281 569.546875 C 615.207031 567.484375 611.632812 562.914062 610.773438 557.269531 C 609.515625 548.976562 614.667969 541.441406 622.785156 539.429688 C 628.832031 537.9375 635.179688 539.40625 639.5625 543.925781 C 642.929688 547.398438 644.222656 552.175781 643.652344 556.996094 C 643.023438 562.253906 639.941406 566.675781 635.011719 569.015625 Z M 633.472656 560.539062 C 636.480469 557.59375 636.523438 552.855469 634.011719 549.726562 C 632.214844 547.488281 629.441406 546.460938 626.644531 546.636719 C 624.066406 546.796875 621.472656 548.058594 619.921875 550.476562 C 617.875 553.679688 618.273438 558.136719 621.164062 560.773438 C 624.582031 563.882812 630.082031 563.867188 633.472656 560.539062 Z M 633.472656 560.539062"></path><path fill-rule="evenodd" d="M 555.613281 541.980469 C 563.921875 546.636719 565.101562 558.96875 559.195312 565.546875 C 556.621094 568.414062 552.882812 570.296875 548.933594 570.324219 L 533.4375 570.433594 L 533.457031 539.96875 L 547.152344 539.96875 C 550.171875 539.960938 552.957031 540.609375 555.613281 541.980469 Z M 554.914062 555.414062 C 555.046875 551 551.921875 547.417969 547.578125 547.410156 L 541.363281 547.410156 C 541.363281 547.410156 541.363281 562.785156 541.363281 562.785156 L 547.664062 562.738281 C 551.753906 562.714844 554.78125 559.613281 554.914062 555.414062 Z M 554.914062 555.414062"></path><path fill-rule="evenodd" d="M 415.1875 569.792969 C 410.824219 571.234375 406.113281 571.136719 401.824219 569.816406 C 397.917969 568.613281 395.140625 565.59375 394.230469 561.488281 L 402.035156 559.386719 C 402.476562 560.894531 403.097656 561.96875 404.238281 562.777344 C 407.808594 564.648438 413.507812 564.023438 413.324219 560.976562 C 413.277344 560.214844 412.433594 559.265625 411.523438 559.027344 L 402.789062 556.785156 C 400.25 556.128906 397.925781 554.738281 396.636719 552.410156 C 395.238281 549.890625 395.230469 546.628906 396.566406 544.058594 C 399.527344 538.339844 408.996094 537.511719 415.097656 540.078125 C 418.292969 541.417969 420.496094 544.109375 421.046875 547.476562 L 413.507812 549.035156 C 413.167969 548.085938 412.714844 546.980469 411.824219 546.488281 C 408.554688 544.675781 403.933594 545.476562 403.886719 547.90625 C 403.875 548.640625 404.503906 549.628906 405.367188 549.867188 L 412.175781 551.75 C 414.425781 552.375 416.652344 552.996094 418.511719 554.359375 C 420.566406 555.867188 421.601562 558.058594 421.675781 560.59375 C 421.792969 564.792969 419.386719 568.40625 415.1875 569.792969 Z M 415.1875 569.792969"></path><path fill-rule="evenodd" d="M 510.699219 539.609375 L 510.648438 558.605469 C 510.699219 565.796875 503.449219 570.777344 496.570312 570.777344 C 489.691406 570.777344 482.496094 565.796875 482.4375 557.257812 L 482.4375 539.640625 C 482.4375 539.640625 490.390625 539.609375 490.390625 539.609375 L 490.453125 557.269531 C 490.464844 560.816406 493.265625 562.988281 496.535156 563.042969 C 500.023438 563.097656 502.839844 560.90625 502.84375 557.21875 L 502.871094 539.640625 Z M 510.699219 539.609375"></path><path fill-rule="nonzero" d="M 454.96875 570.046875 L 447.070312 570.101562 L 447.058594 546.996094 L 437.910156 546.976562 L 437.921875 539.628906 L 464.21875 539.628906 L 464.285156 546.960938 L 454.976562 546.945312 Z M 454.96875 570.046875"></path><path fill-rule="nonzero" d="M 591.597656 570.054688 L 583.707031 570.085938 L 583.710938 539.621094 L 591.589844 539.617188 Z M 591.597656 570.054688"></path><path fill-rule="evenodd" d="M 631.195312 427.625 C 629.011719 429.355469 627.023438 431.328125 624.824219 433.4375 C 624.292969 433.945312 623.703125 434.476562 622.972656 434.566406 C 621.734375 434.722656 621.457031 426.347656 621.425781 425.195312 C 621.195312 415.796875 623.503906 404.066406 633.625 400.617188 C 637.792969 399.191406 642.183594 400.308594 644.871094 403.238281 C 647.96875 406.617188 648.53125 411.359375 646.511719 415.398438 C 644.453125 419.507812 640.609375 422.246094 636.554688 424.207031 C 634.550781 425.183594 632.820312 426.335938 631.195312 427.625 Z M 631.195312 427.625"></path><path fill-rule="evenodd" d="M 698.535156 472.488281 C 688.902344 475.40625 679.507812 471.96875 671.304688 466.511719 L 662.238281 460.488281 C 658.636719 458.09375 654.847656 456.324219 650.679688 455.21875 C 639.878906 452.34375 629.773438 457.222656 622.726562 465.453125 C 612.933594 476.898438 609.507812 492.105469 601.324219 504.566406 C 598.289062 509.183594 594.25 513.664062 588.789062 515.320312 C 585.25 516.390625 581.667969 516.015625 578.410156 514.265625 C 570.800781 510.171875 566.804688 500.933594 563.042969 493.304688 L 557.234375 481.558594 C 556.023438 479.105469 553.523438 475.75 551.085938 476.46875 C 549.707031 476.878906 548.507812 477.941406 547.917969 479.246094 L 544.835938 486.054688 C 541.539062 494.425781 537.148438 505.464844 530.488281 511.273438 C 522.300781 518.410156 512.171875 516.8125 504.574219 509.664062 C 499.25 504.652344 496.015625 497.574219 493.253906 490.808594 L 489.015625 480.445312 C 487.40625 476.488281 485.273438 472.890625 482.394531 469.789062 C 477.136719 464.113281 470.074219 463.417969 463.820312 467.921875 C 461.21875 469.808594 458.988281 471.960938 457.136719 474.609375 L 447.867188 487.855469 C 444.453125 492.734375 441.210938 497.523438 437.203125 501.894531 C 434.113281 505.261719 430.902344 508.15625 427.082031 510.605469 C 411.105469 520.820312 399.1875 513.625 383.039062 509.882812 C 367.882812 506.371094 351.726562 507.132812 337.035156 512.285156 C 332.988281 513.710938 328.988281 515.339844 324.789062 516.265625 C 321.828125 516.921875 316.101562 518.253906 314.378906 514.691406 C 312.617188 511.050781 317.507812 506.691406 319.640625 504.277344 C 322.566406 500.972656 325.820312 497.957031 329.289062 495.226562 C 336.289062 489.714844 344.125 485.347656 352.175781 481.578125 C 358.996094 478.390625 366.011719 475.628906 373.039062 472.9375 L 392.007812 465.667969 C 397.507812 463.5625 404.21875 460.171875 406.777344 454.96875 C 408.558594 451.34375 407.6875 447.375 404.835938 444.574219 C 398.898438 438.742188 388.636719 437.886719 380.4375 439.253906 C 373.320312 440.441406 366.773438 442.773438 360.28125 445.84375 C 357.835938 447 355.566406 448.234375 352.996094 448.933594 C 349.59375 449.851562 346.015625 448.105469 345.066406 444.734375 C 344.546875 442.894531 344.9375 440.816406 346.003906 439.207031 C 347.722656 436.585938 349.894531 434.472656 352.292969 432.386719 C 359.613281 426.035156 367.730469 420.90625 376.722656 417.269531 C 393.710938 410.40625 416.996094 409.140625 431.890625 420.496094 C 440.300781 426.914062 443.8125 437.5625 440.5 447.664062 C 438.71875 453.089844 435.300781 457.609375 430.894531 461.238281 C 422.761719 467.929688 413.425781 470.3125 403.507812 472.957031 L 388.097656 477.058594 C 385.019531 477.878906 382.230469 478.960938 379.269531 480.128906 C 378.6875 480.359375 378.167969 480.980469 377.898438 481.714844 C 381.527344 481.746094 384.871094 482.039062 388.449219 482.757812 C 399.976562 485.070312 410.496094 487.039062 422.175781 484.976562 C 431.660156 483.289062 439.738281 478.628906 445.898438 471.257812 C 448.917969 467.640625 451.519531 463.929688 454.121094 459.960938 C 457.339844 455.050781 460.46875 450.300781 464.066406 445.671875 C 466.457031 442.601562 469.019531 439.933594 472.207031 437.714844 C 482.464844 430.566406 494.484375 429.984375 504.230469 438.304688 C 507.289062 440.914062 509.550781 444.113281 511.429688 447.675781 L 517.167969 460.230469 C 519.449219 465.222656 522.257812 472.371094 526.945312 474.707031 C 529.300781 475.886719 531.9375 475.390625 533.660156 473.351562 C 534.699219 472.128906 535.503906 470.570312 535.917969 468.941406 L 538.71875 457.933594 L 541.066406 448.652344 C 541.855469 445.53125 543.246094 442.683594 545.132812 440.101562 C 549.382812 434.285156 556.125 432.902344 562.203125 437.015625 C 564.714844 438.722656 566.902344 440.753906 568.503906 443.335938 L 574.582031 453.089844 C 578.871094 460.832031 582.839844 474.347656 594.257812 469.191406 C 603.324219 465.097656 610.003906 453.464844 617.082031 446.664062 C 625.382812 438.675781 634.589844 431.464844 645.128906 426.667969 C 663.410156 418.359375 692.996094 417.316406 707.511719 433.644531 C 710.640625 437.171875 712.640625 441.414062 713.507812 445.804688 C 715.6875 456.851562 710.699219 468.8125 698.535156 472.488281 Z M 698.535156 472.488281"></path></symbol>
+</svg>
+
+<div class="grain" aria-hidden="true"></div>
+
+<a class="sr-only skip" href="#main">Skip to content</a>
+
+<!-- ================= NAV ================= -->
+<header class="nav on-cover" data-nav="" data-on="carbon">
+  <div class="wrap">
+    <a class="nav-mark" href="#top" aria-label="2WStudio, başa dön">
+      <svg aria-hidden="true"><use href="#logomark"></use></svg>
+    </a>
+    <nav aria-label="Ana menü">
+      <ul class="nav-links">
+        <li><a href="#ventures">Girişimler</a></li>
+        <li><a href="#approach">Yaklaşım</a></li>
+        <li><a href="#about">Hakkımızda</a></li>
+        <li class="lang" role="group" aria-label="Dil"><button type="button" lang="en" data-lang="en" aria-pressed="false">EN</button><span aria-hidden="true">/</span><button type="button" lang="tr" data-lang="tr" aria-pressed="true">TR</button></li>
+        <li><a class="btn btn-acid" href="#contact">Bize yazın</a></li>
+        <li><button class="menu-btn" type="button" aria-expanded="false" aria-controls="sheet" data-menu-open="">Menü</button></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Menü" data-sheet="">
+  <div class="sheet-top">
+    <svg aria-hidden="true"><use href="#logomark"></use></svg>
+    <button class="menu-btn" type="button" data-menu-close="">Kapat <span aria-hidden="true">×</span></button>
+  </div>
+  <nav aria-label="Mobil menü">
+    <ol>
+      <li><a href="#ventures">Girişimler</a></li>
+      <li><a href="#approach">Yaklaşım</a></li>
+      <li><a href="#about">Hakkımızda</a></li>
+      <li><a href="#contact">İletişim</a></li>
+    </ol>
+    <a class="btn btn-acid" href="#contact">Bize yazın <span class="arrow" aria-hidden="true">→</span></a>
+    <p class="sheet-foot muted">Curiosity with intent.</p>
+  </nav>
+</div>
+
+<main id="main">
+<div class="gridlines" data-gridlines="" aria-hidden="true"><div class="wrap"><div class="grid"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div></div>
+
+<!-- ================= COVER =================
+     Full logo as the masthead (guide 8.2: the cover always carries the full logo).
+     The Wayglim light bends toward the cursor; the Ventures page slides up over the cover. -->
+<div class="cover">
+  <section class="hero s-carbon" id="top" data-surface="carbon">
+    <div class="hero-bg" data-wayglim="hero" aria-hidden="true"></div>
+    <div class="hero-in">
+      <svg class="hero-logo hero-fade" role="img" aria-label="2WStudio"><use href="#logo-primary"></use></svg>
+      <ul class="hero-meta meta hero-fade">
+        <li>Kuruluş 2025</li>
+        <li>Dubai, BAE</li>
+        <li>Bilim / Proje Yönetimi / Ticaret / Macera / Yapay Zekâ ve Dijital</li>
+      </ul>
+      <div class="hero-side">
+        <p class="lead hero-fade">Farklı sektörlerde fikirlerin peşine düşen, olasılıkları gerçeğe dönüştüren bağımsız bir girişim stüdyosu.</p>
+        <div class="hero-ctas hero-fade">
+          <a class="link" href="#about">Bizi tanıyın <span class="arrow" aria-hidden="true">→</span></a>
+          <a class="btn btn-acid" href="#ventures">Girişimlerimizi keşfedin <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <h1 class="hero-title">
+        <span class="hero-line l1"><span>It starts with</span></span>
+        <span class="hero-line l2"><span>*what if<span class="q">?</span></span></span>
+      </h1>
+    </div>
+  </section>
+</div>
+
+<!-- ================= 01 VENTURES ================= -->
+<section class="sec over ventures s-paper" id="ventures" data-surface="paper">
+  <div class="wrap">
+    <p class="runhead"><span>01</span><span>Girişimler</span><span>Farklı alanlar. Tek stüdyo.</span></p>
+    <div class="grid opener">
+      <h2 class="display d-xl"><span class="rise"><span>Fikirler</span></span> <span class="rise"><span class="serif-i">şekil alır.</span></span></h2>
+      <p class="lead" data-reveal="">Bu bir hizmet listesi değil. Aynı merak, beş farklı alanda iş başında.</p>
+    </div>
+
+    <div class="grid v-body">
+      <ol class="v-list" data-ventures="">
+        <li class="venture is-active" data-img="0" data-follow-tint="" data-follow-imgs="/assets/images/interactive-science-centre-water-exhibit.webp,/assets/images/industrial-heritage-museum-exhibition.webp,/assets/images/science-museum-space-astronomy-exhibit.webp,/assets/images/airplane-park-science-centre-aircraft.webp,/assets/images/interactive-science-sound-acoustics-exhibit.webp">
+          <div class="v-row" tabindex="0">
+            <span class="v-num">01</span>
+            <div>
+              <h3>Bilim ve Deneyim</h3>
+              <p class="v-def">Bilimi, öğrenmeyi ve keşfetmeyi daha etkileyici kılmanın yeni yollarını arıyoruz.</p>
+              <div class="v-more">
+                <p class="v-detail">Soyut bir fikri bir anda elle tutulur kılan bilim merkezleri, sürükleyici simülasyonlar ve enstalasyonlar.</p>
+                <ul class="v-tags"><li>Akışkanlar dinamiği</li><li>Havacılık</li><li>İnsan anatomisi</li><li>Müzeler</li></ul>
+              </div>
+              <div class="reel v-reel" data-reel="" role="region" aria-label="Bilim ve Deneyim fotoğrafları, kaydırarak gezin" tabindex="0">
+                <ul class="reel-track">
+                  <li class="photo"><img src="/assets/images/interactive-science-centre-water-exhibit.webp" width="1600" height="1200" loading="lazy" alt="Bir bilim merkezinde etkileşimli su ve kuraklık sergisi" title="Su ve kuraklık sergisi"></li>
+                  <li class="photo"><img src="/assets/images/industrial-heritage-museum-exhibition.webp" width="1600" height="1200" loading="lazy" alt="Tarihi makinelerle endüstriyel miras sergisi" title="Endüstriyel miras"></li>
+                  <li class="photo"><img src="/assets/images/science-museum-space-astronomy-exhibit.webp" width="1600" height="1200" loading="lazy" alt="Dünya küresiyle uzay ve astronomi salonu" title="Uzay ve astronomi"></li>
+                  <li class="photo"><img src="/assets/images/airplane-park-science-centre-aircraft.webp" width="1600" height="900" loading="lazy" alt="Bir uçak parkında sergilenen uçak" title="Havacılık"></li>
+                  <li class="photo"><img src="/assets/images/interactive-science-sound-acoustics-exhibit.webp" width="1600" height="1200" loading="lazy" alt="Akortlu borulardan bir çalgıyla ses ve akustik sergisi" title="Ses ve akustik"></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="venture" data-img="1" data-follow-imgs="/assets/images/project-management-site-supervisors.webp" data-follow-bw="">
+          <div class="v-row" tabindex="0">
+            <span class="v-num">02</span>
+            <div>
+              <h3>Proje Yönetimi</h3>
+              <p class="v-def">Karmaşık kurulumları ilk yerleşim planından bitmiş mekâna kadar planlıyor ve yönetiyoruz.</p>
+              <div class="v-more">
+                <p class="v-detail">En derin deneyimimiz uçuş simülatörü kurulumlarında: alan tasarımı, mockup üretimi ve kurulumun kendisi, sahadaki yerel ekiplerle birlikte.</p>
+                <ul class="v-tags"><li>Uçuş simülatörleri</li><li>Alan tasarımı</li><li>Mockup</li><li>Yerel ekipler</li></ul>
+              </div>
+              <figure class="photo bw v-photo"><img src="/assets/images/project-management-site-supervisors.webp" width="1600" height="900" loading="lazy" alt="İskeleler arasında plan yapan baretli iki saha sorumlusu ve çevrelerinde çalışan ekip" title="Şantiyede proje yönetimi"></figure>
+            </div>
+          </div>
+        </li>
+        <li class="venture" data-img="2" data-follow-imgs="/assets/images/trading-port-crane-containers.webp" data-follow-bw="">
+          <div class="v-row" tabindex="0">
+            <span class="v-num">03</span>
+            <div>
+              <h3>Ticaret</h3>
+              <p class="v-def">Sektörler arasında fırsatları, pazarları ve ortaklıkları buluşturuyoruz.</p>
+              <div class="v-more">
+                <p class="v-detail">İşimiz ürün satmaktan çok tedarik sorunlarını çözmek. Bir şeyi bulmak zorsa, ağımızda nereye bakılacağını bilen biri genellikle vardır.</p>
+                <ul class="v-tags"><li>İnsanlar</li><li>Ürünler</li><li>Ülkeler</li></ul>
+              </div>
+              <figure class="photo bw v-photo"><img src="/assets/images/trading-port-crane-containers.webp" width="1600" height="900" loading="lazy" alt="Limanda bir vincin konteyner kaldırışını izleyen iki kişi" title="Limanda konteyner yükleme"></figure>
+            </div>
+          </div>
+        </li>
+        <li class="venture" data-img="3" data-follow-imgs="/assets/images/adventure-train-window-coastline.webp" data-follow-bw="">
+          <div class="v-row" tabindex="0">
+            <span class="v-num">04</span>
+            <div>
+              <h3>Macera</h3>
+              <p class="v-def">Hareketin, keşfin ve deneyimin açtığı yeni olasılıkların peşindeyiz.</p>
+              <div class="v-more">
+                <p class="v-detail">Yamaç paraşütü, keşif gezileri ve açık hava projeleri bizi anlamaya çalıştığımız dünyaya yakın tutar.</p>
+                <ul class="v-tags"><li>Yamaç paraşütü</li><li>Keşif gezileri</li><li>Açık hava</li></ul>
+              </div>
+              <figure class="photo bw v-photo"><img src="/assets/images/adventure-train-window-coastline.webp" width="1455" height="1081" loading="lazy" alt="Açık bir tren penceresinden görünen kıyı ve rüzgârda savrulan perde" title="Tren penceresinden kıyı"></figure>
+            </div>
+          </div>
+        </li>
+        <li class="venture" data-img="4" data-follow-imgs="/assets/images/studio-ai-innovation-lab.webp" data-follow-bw="">
+          <div class="v-row" tabindex="0">
+            <span class="v-num">05</span>
+            <div>
+              <h3>Yapay Zekâ Otomasyonu ve Dijital Girişimler</h3>
+              <p class="v-def">Gerçek ihtiyaçlardan yola çıkarak yapay zekâ otomasyonları ve dijital ürünler geliştiriyoruz.</p>
+              <div class="v-more">
+                <p class="v-detail">Yapay zekâyı moda olduğu için değil, insanların işini gerçekten kolaylaştırdığı yerde kullanıyoruz.</p>
+                <ul class="v-tags"><li>Otomasyon</li><li>Özel araçlar</li><li>Karar desteği</li><li>Uygulamalar</li></ul>
+                <a class="link" href="#making">İlk iki uygulamamız <span class="arrow" aria-hidden="true">↓</span></a>
+              </div>
+              <figure class="photo bw v-photo"><img src="/assets/images/studio-ai-innovation-lab.webp" width="1408" height="768" loading="lazy" alt="Ekranlarda iş akışı şemaları ve bir analiz paneli" title="Yapay zeka otomasyonları ve dijital girişimler"></figure>
+            </div>
+          </div>
+        </li>
+      </ol>
+      <p class="v-aside" aria-hidden="true"><span class="meta muted">Alan</span><span class="v-big" data-v-big="">01</span><span class="v-name" data-v-name="">Bilim ve Deneyim</span></p>
+    </div>
+    <div class="follow" data-follow="" aria-hidden="true"><div class="follow-in"></div></div>
+  </div>
+</section>
+
+<!-- ================= IN THE MAKING (the apps) =================
+     Each app is a full-screen poster; Marklings slides up over Flick! (both sticky on wide screens).
+     The logo and the address beside it both open the app's site. -->
+<section class="over s-carbon apps" id="making" data-surface="carbon">
+  <div class="wrap apps-head"><p class="runhead"><span>01.5</span><span>Hayata geçenler</span><span>Çizim masasının ötesinde.</span></p></div>
+
+  <article class="poster poster-flick" aria-labelledby="flick-title">
+    <div class="poster-bg" aria-hidden="true"><img src="/assets/images/flick-friends-red-car-motion.webp" width="1538" height="1022" loading="lazy" alt="Gece bir arabada birlikte gülüp telefona bakan arkadaşlar, Flick! Social uygulaması için" title="Flick! Social uygulaması"></div>
+    <div class="wrap poster-grid">
+      <p class="meta p-top"><span class="dot" aria-hidden="true"></span>Amiral gemisi<span aria-hidden="true">/</span>Flick! Sosyal Çakmak<span aria-hidden="true">/</span>Bir 2WStudio girişimi<span aria-hidden="true">/</span>Yayında</p>
+      <p class="p-no" aria-hidden="true">No. 01</p>
+      <h3 class="p-logo" id="flick-title"><a class="logo-link" href="https://sosyalcakmak.com" target="_blank" rel="noopener"><span class="sr-only">Flick! Social</span><svg class="logo-flick" aria-hidden="true"><use href="#flick-logotype"></use></svg></a></h3>
+      <a class="p-site" href="https://sosyalcakmak.com" target="_blank" rel="noopener"><span>sosyalcakmak.com</span><span class="arrow" aria-hidden="true">↗︎</span></a>
+      <div class="p-base">
+        <p class="pt"><span class="pt-n">01</span>Bu bir “sosyal çakmak” topluluğudur.</p><p class="pt"><span class="pt-n">02</span>Çakmağın üstündeki kodu tara ya da yaz.</p><p class="pt"><span class="pt-n">03</span>Çakmağını biri bulur, ilk kıvılcım oluşur.</p>
+        <p class="meta f-tags p-end">iOS ve Android / Sosyal çakmak / Topluluk</p>
+      </div>
+    </div>
+  </article>
+
+  <article class="poster poster-mk" aria-labelledby="mk-title">
+    <div class="poster-bg" aria-hidden="true"><img src="/assets/images/marklings-pencil-circled-word.webp" width="1674" height="939" loading="lazy" alt="Basılı bir sayfada bilinmeyen bir kelimeyi daire içine alan mavi kalem, Marklings uygulaması için" title="Marklings yapay zeka çeviri uygulaması"></div>
+    <div class="wrap poster-grid">
+      <p class="meta p-top"><span class="dot" aria-hidden="true"></span>No. 02<span aria-hidden="true">/</span>Okurken öğren<span aria-hidden="true">/</span>Bir 2WStudio girişimi<span aria-hidden="true">/</span>Yayında</p>
+      <p class="p-no" aria-hidden="true">No. 02</p>
+      <h3 class="p-logo" id="mk-title"><a class="logo-link" href="https://marklings.com" target="_blank" rel="noopener"><span class="sr-only">Marklings</span><svg class="logo-mk" aria-hidden="true"><use href="#marklings-wordmark"></use></svg></a></h3>
+      <a class="p-site" href="https://marklings.com" target="_blank" rel="noopener"><span>marklings.com</span><span class="arrow" aria-hidden="true">↗︎</span></a>
+      <div class="p-base">
+        <p class="pt"><span class="pt-n">01</span>Yalnızca bilmediğin kelimeleri işaretle.</p><p class="pt"><span class="pt-n">02</span>Sayfayı kamerayla çek; yapay zeka işaretlileri okur ve çevirir.</p><p class="pt"><span class="pt-n">03</span>Kartlar ve testlerle pekiştir.</p>
+        <p class="meta f-tags p-end">iPhone / Okuma / Kelime dağarcığı</p>
+      </div>
+    </div>
+  </article>
+</section>
+
+<!-- ================= ODD REQUESTS ================= -->
+<section class="sec over odd s-acid" id="odd-requests" data-surface="acid" aria-labelledby="odd-title">
+  <div class="wrap">
+    <p class="runhead"><span>Masa</span><span>Sıra dışı talepler masası / Her zaman açık</span><span>Bilinmeyen topraklar.</span></p>
+    <div class="grid odd-top">
+      <h2 class="display d-xl" id="odd-title"><span class="rise"><span>Tuhaf olanı</span></span> <span class="rise"><span class="serif-i">bize getirin.</span></span></h2>
+      <p class="body" data-reveal="">Her proje bir kategoriye sığmaz; en sevdiklerimiz de genellikle onlar olur. Bize alışılmadık olanı, bulunması zor olanı ve biraz imkânsız görüneni getirirler. Çoğu zaman da onu nasıl gerçekleştireceğimizi biliriz.</p>
+    </div>
+    <ul class="odd-q">
+      <li><q>Bize bir A330 uçak gövdesi bulabilir misiniz?</q></li>
+      <li><q>İçinde yürünebilen bir insan kalbi modeline ihtiyacımız var.</q></li>
+      <li><q>Bizi bir yanardağın üzerinden uçurabilecek birini bulun.</q></li>
+    </ul>
+    <div class="odd-foot">
+      <p>Ve evet, daha tuhafları da oldu.</p>
+      <a class="btn btn-carbon" href="mailto:info@2wstudio.com?subject=An%20odd%20request">Sıra dışı bir talep gönderin <span class="arrow" aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 02 APPROACH =================
+     The second light (Wayglim export 1) stays fixed while words and photographs slide over it. -->
+<section class="stage over s-carbon" id="approach" data-surface="carbon">
+  <div class="stage-bg" aria-hidden="true">
+    <div class="stage-light" data-wayglim="mid"></div>
+    <div class="stage-scrim"></div>
+  </div>
+  <div class="stage-body sec">
+    <div class="wrap">
+      <p class="runhead"><span>02</span><span>Yaklaşım</span><span>Farklı bakın.</span></p>
+      <h2 class="sr-only">Observe. Question. Make.</h2>
+
+      <div class="verb">
+        <p class="verb-word">Observe.</p>
+        <div class="verb-side">
+          <figure class="fig">
+            <div class="photo"><img src="/assets/images/observe-tram-window-reflections.webp" width="1448" height="1086" loading="lazy" alt="Tramvay camından, yansımalarla katmanlanmış bir nehir kenarı şehri" title="Tramvay camında yansımalar"></div>
+            <figcaption class="cap"><b>Fig. 03</b><span>Bakmanın başka bir yolu.</span></figcaption>
+          </figure>
+          <p class="verb-def"><b>01</b>Daha yakından bakın. Başkalarının gözden kaçırdığını fark edin.</p>
+        </div>
+      </div>
+      <div class="verb r">
+        <p class="verb-word">Question.</p>
+        <div class="verb-side">
+          <figure class="fig">
+            <div class="photo"><img src="/assets/images/question-prism-light.webp" width="948" height="640" loading="lazy" alt="Prizmadan geçip renklere ayrılan ışık" title="Prizmadan geçen ışık"></div>
+            <figcaption class="cap"><b>Fig. 04</b><span>Görünenin ötesinde.</span></figcaption>
+          </figure>
+          <p class="verb-def"><b>02</b>Apaçık olanı sorgulayın. Alternatifleri düşünün.</p>
+        </div>
+      </div>
+      <div class="verb">
+        <p class="verb-word">Make.</p>
+        <div class="verb-side">
+          <figure class="fig">
+            <div class="photo bw"><img src="/assets/images/make-studio-still-life.webp" width="1536" height="1024" loading="lazy" alt="Güneş alan bir stüdyo masasında eskiz defteri, baskılar ve kıvrılmış bir kâğıt" title="Stüdyo masası"></div>
+            <figcaption class="cap"><b>Fig. 05</b><span>Düşünceden biçime.</span></figcaption>
+          </figure>
+          <p class="verb-def"><b>03</b>Fikirlere, düşüncenin ötesinde bir hayat verin.</p>
+        </div>
+      </div>
+
+      <p class="essence">Curiosity with intent.</p>
+
+      <div class="grid philosophy">
+        <div class="ph-title">
+          <p class="meta muted">Felsefe</p>
+          <h2 class="display d-l" style="font-weight:600;margin-top:20px"><span class="rise"><span>Dünya</span></span> <span class="rise"><span>açık bir soru.</span></span></h2>
+          <span class="serif-i">Her zaman keşfedecek bir şey daha var.</span>
+          <p class="body">Dünyayı sorgulanabilen, keşfedilebilen ve yeniden hayal edilebilen bir yer olarak görüyoruz. Merakın, eyleme dönüştüğünde anlam kazandığına inanıyoruz.</p>
+        </div>
+        <div class="manifesto">
+          <p class="meta muted">Manifesto</p>
+          <p>Dünyanın hâlâ olasılıklarla dolu olduğuna inanıyoruz.</p>
+          <p>Her şey çözülmüş değil. Her soru sorulmuş değil. Ve her şey olduğu gibi kalmak zorunda değil.</p>
+          <p>İlhamı gündelik hayatta, tanımadığımız yerlerde, başka disiplinlerde ve bunların arasındaki bağlarda buluyoruz.</p>
+          <p>Bazı fikirler ürüne dönüşür. Bazıları deneyime. Bazılarıysa bambaşka girişimlere.</p>
+          <p class="close">Fikri, nereye götürürse götürsün takip ederiz.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 03 ABOUT ================= -->
+<section class="over s-paper" id="about" data-surface="paper">
+  <!-- Through the Mark (guide 8.5 / 16): the exact logomark is a window onto the photograph. -->
+  <div class="through" data-through="">
+    <span class="through-surface" data-surface="carbon" data-through-deep="" aria-hidden="true"></span>
+    <div class="through-pin">
+      <img class="through-photo" src="/assets/images/about-concrete-corridor.webp" width="1536" height="1024" alt="Uzun bir beton koridorda yürüyen insanlar, siyah beyaz" loading="lazy">
+      <div class="through-shade" aria-hidden="true"></div>
+      <svg class="through-veil" aria-hidden="true" focusable="false">
+        <defs><mask id="through-hole" maskUnits="userSpaceOnUse" x="0" y="0" width="100%" height="100%">
+          <rect width="100%" height="100%" fill="#fff"></rect>
+          <use href="#logomark" data-through-mark="" fill="#000"></use>
+        </mask></defs>
+        <rect width="100%" height="100%" mask="url(#through-hole)"></rect>
+      </svg>
+      <div class="through-intro">
+        <p class="runhead"><span>03</span><span>Hakkımızda</span><span>Bir kategori değil, bir kültür.</span></p>
+        <div class="grid">
+          <h2 class="display d-l">Bir merak <span class="serif-i">kültürü.</span></h2>
+          <p class="lead">Dubai merkezli girişimciler, tasarımcılar, üreticiler ve problem çözücüler.</p>
+        </div>
+      </div>
+      <div class="through-outro" aria-hidden="true"><p class="story-title">İki su.<br>İki zihin.</p></div>
+    </div>
+  </div>
+
+  <div class="wrap about-body">
+    <div class="grid story" id="story">
+      <p class="meta muted">İsim</p>
+      <h3 class="story-title story-head">İki su.<br>İki zihin.</h3>
+      <div class="story-cols" data-reveal="">
+        <p>2WStudio adını kurucuları Deniz ve Irmak’tan alıyor: bir deniz, bir ırmak. İki farklı bakış açısı, dünyaya ve onun neye dönüşebileceğine duyulan ortak bir merakla bir araya geliyor.</p>
+        <p>İsmimiz, disiplinler arasında akabilme, yeni koşullara uyum sağlayabilme ve beklenmedik yönleri keşfedebilme özgürlüğünü yansıtıyor.</p>
+        <p>Bizi tek bir sektör ya da sabit bir çalışma biçimi tanımlamaz. Bizi nasıl düşündüğümüz, neyi sorguladığımız ve neyi üretmeyi seçtiğimiz tanımlar.</p>
+      </div>
+    </div>
+
+    <div class="grid a-split">
+      <figure class="fig" data-reveal="">
+        <div class="photo bw"><img src="/assets/images/studio-project-idea-board.webp" width="1536" height="1024" loading="lazy" alt="Eskizler, notlar ve fikirleri birbirine bağlayan iplerle dolu bir proje panosu" title="Proje fikir panosu"></div>
+        <figcaption class="cap"><b>Fig. 06</b><span>Noktaları birleştirmek işin doğasında var.</span></figcaption>
+      </figure>
+      <div class="a-text" data-reveal="2">
+        <p class="standfirst">Merak ve bir şeyleri hayata geçirme isteği üzerine kurulu, bağımsız ve çok disiplinli bir girişim stüdyosu.</p>
+        <p class="body">Fırsatları keşfediyor, yerleşik yaklaşımları sorguluyor ve farklı sektörlerdeki fikirleri birbirine bağlıyoruz. Araştırma, deney ve geliştirmeyle umut vadeden fikirleri ürünlere, deneyimlere ve yeni girişimlere dönüştürüyoruz.</p>
+        <p class="body">İşimiz tek bir sektöre, mecraya ya da çalışma biçimine sığmaz. Bizi ilgilendiren, bir fikrin bizi nereye götürebileceği ve neye dönüşebileceği.</p>
+      </div>
+    </div>
+
+    <dl class="facts" data-reveal="">
+      <div class="fact"><dt>2025</dt><dd>Dubai’de kuruldu</dd></div>
+      <div class="fact"><dt data-count="5" data-pad="2">05</dt><dd>Alan, tek çatı altında</dd></div>
+      <div class="fact"><dt data-count="10" data-suffix="+">10+</dt><dd>Hareket hâlinde fikir</dd></div>
+      <div class="fact"><dt>Küresel</dt><dd>Sınırların ötesine uzanan bir ağ</dd></div>
+    </dl>
+
+    <div class="grid glossary">
+      <h3 class="display d-m">Altı özellik. <span class="serif-i">Tek bir bakış açısı.</span></h3>
+      <ol>
+        <li data-reveal=""><h3>Bağımsız.</h3><p>Kendi koşullarımızla düşünür, kendi koşullarımızla çalışırız.</p></li>
+        <li data-reveal="2"><h3>Meraklı.</h3><p>Başkalarının gözden kaçırabileceği şeylere dikkat ederiz.</p></li>
+        <li data-reveal=""><h3>Özenli.</h3><p>Açıklığa, düşünceye ve ayrıntıya değer veririz.</p></li>
+        <li data-reveal="2"><h3>Ham.</h3><p>Dürüstlüğü, kusuru ve bitmemiş süreci severiz.</p></li>
+        <li data-reveal=""><h3>Cesur.</h3><p>Bilinmeyen topraklara adım atmaktan çekinmeyiz.</p></li>
+        <li data-reveal="2"><h3>Alışılmadık.</h3><p>Yerleşik yöntemlere bağlı kalmayız.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 04 CONTACT + FOOTER ================= -->
+<div class="end over">
+<section class="sec contact s-paper" id="contact" data-surface="paper">
+  <div class="wrap">
+    <p class="runhead"><span>04</span><span>İletişim</span><span>Olasılıklara açık.</span></p>
+    <div class="grid c-head">
+      <h2 class="display d-xl"><span class="rise"><span>Bakalım</span></span> <span class="rise"><span>nereye <span class="serif-i">varacak.</span></span></span></h2>
+      <p class="lead" data-reveal="">Bir fikir, bir soru ya da beklenmedik bir fırsat. Çoğu şey iyi bir sohbetle başlar.</p>
+    </div>
+
+    <div class="grid c-body" data-contact="">
+      <!-- Left column runs the full height of the form: the address set large at the top,
+           the small print at the bottom on the same line as the form's last edge. -->
+      <div class="c-info" data-reveal="">
+        <div class="ci-top">
+          <p class="meta muted">E-posta</p>
+          <a class="mail" href="mailto:info@2wstudio.com"><span>info@</span><span>2wstudio.com</span></a>
+        </div>
+        <div class="ci-base">
+          <div>
+            <p class="meta muted">Takip edin</p>
+            <ul class="socials">
+              <li><a href="https://instagram.com/2wstudio" target="_blank" rel="noopener">Instagram <span class="arrow" aria-hidden="true">↗︎</span></a></li>
+              <li><a href="https://x.com/2wstudio" target="_blank" rel="noopener">X <span class="arrow" aria-hidden="true">↗︎</span></a></li>
+            </ul>
+          </div>
+          <div>
+            <p class="meta muted">Stüdyo</p>
+            <p class="based">Merkezimiz Dubai, çalışma alanımız her yer. Doğrudan yardımcı olamasak da büyük ihtimalle olabilecek birini tanırız.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="c-panel s-carbon" data-reveal="2">
+        <div class="cp-light" data-wayglim="form" aria-hidden="true"></div>
+        <div class="cp-scrim" aria-hidden="true"></div>
+        <div class="cp-top">
+          <p class="meta">Yeni mesaj</p>
+          <p class="cp-to"><span class="muted">Kime</span> 2WStudio, Dubai</p>
+        </div>
+        <form class="form" novalidate="" data-form="">
+          <fieldset class="topics">
+            <legend class="cp-label"><span class="n">01</span>Konu nedir? <small>(isteğe bağlı)</small></legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="topic" value="Venture idea"><span>Bir girişim fikri</span></label>
+              <label class="chip"><input type="radio" name="topic" value="Partnership"><span>Bir iş birliği</span></label>
+              <label class="chip"><input type="radio" name="topic" value="Odd request"><span>Sıra dışı bir talep</span></label>
+              <label class="chip"><input type="radio" name="topic" value="Press"><span>Basın</span></label>
+              <label class="chip"><input type="radio" name="topic" value="Other"><span>Başka bir şey</span></label>
+            </div>
+          </fieldset>
+          <div class="field">
+            <label class="cp-label" for="f-name"><span class="n">02</span>Adınız</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required="" aria-describedby="e-name">
+            <p class="err" id="e-name" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label class="cp-label" for="f-email"><span class="n">03</span>E-posta</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" required="" aria-describedby="e-email">
+            <p class="err" id="e-email" aria-live="polite"></p>
+          </div>
+          <div class="field full tel-field" data-tel="">
+            <label class="cp-label" for="f-phone"><span class="n">04</span>Telefon <small>(isteğe bağlı)</small></label>
+            <div class="tel-row">
+              <button class="cc-btn" type="button" aria-haspopup="listbox" aria-expanded="false" aria-controls="cc-pop" data-cc-btn=""><img class="flag" src="https://flagcdn.com/w40/ae.png" alt="" width="22" height="16" data-cc-flag=""><span data-cc-code="">+971</span><svg class="chev" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"></path></svg></button>
+              <input id="f-phone" name="phone" type="tel" autocomplete="tel-national" inputmode="tel" aria-describedby="e-phone">
+            </div>
+            <div class="cc-pop" id="cc-pop" hidden="" data-cc-pop="">
+              <input class="cc-search" type="text" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="true" aria-controls="cc-list" aria-autocomplete="list" data-cc-search="">
+              <ul class="cc-list" id="cc-list" role="listbox" data-cc-list=""></ul>
+            </div>
+            <p class="err" id="e-phone" aria-live="polite"></p>
+          </div>
+          <div class="field full">
+            <label class="cp-label" for="f-msg"><span class="n">05</span>Fikriniz, sorunuz ya da fırsatınız</label>
+            <textarea id="f-msg" name="message" rows="5" required="" aria-describedby="e-msg"></textarea>
+            <p class="err" id="e-msg" aria-live="polite"></p>
+          </div>
+          <div aria-hidden="true" style="position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden">
+            <label>Website <input type="text" data-hp="" tabindex="-1" autocomplete="off"></label>
+          </div>
+          <div class="ts-box" data-turnstile="" style="width:100%"></div>
+          <div class="form-foot">
+            <button class="btn btn-acid" type="submit">Mesajı gönder <span class="arrow" aria-hidden="true">→</span></button>
+            <p class="form-err" role="alert" data-form-err=""></p>
+          </div>
+        </form>
+        <div class="form-done" role="status" tabindex="-1" data-done="">
+          <p class="h3">Teşekkürler. Mesajınız bize ulaştı.</p>
+          <p class="body muted">Özenle okuyup size dönüş yapacağız.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER =================
+     Sits underneath Contact and is uncovered as the page lifts away.
+     Third light (Wayglim export 2), the full logo and the signature line. -->
+<footer class="footer s-carbon" data-surface="carbon" data-surface-under="">
+  <div class="footer-light" data-wayglim="end" aria-hidden="true"></div>
+  <div class="footer-scrim" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="grid f-sign">
+      <svg role="img" aria-label="2WStudio"><use href="#logo-primary"></use></svg>
+      <p class="display"><span class="serif-i">Follow the idea.</span><span class="muted">Bağımsız bir girişim stüdyosu.</span></p>
+    </div>
+    <div>
+      <div class="grid f-cols">
+        <div><p class="meta">Stüdyo</p><ul><li><a href="#ventures">Girişimler</a></li><li><a href="#approach">Yaklaşım</a></li><li><a href="#about">Hakkımızda</a></li><li><a href="#contact">İletişim</a></li></ul></div>
+        <div><p class="meta">Girişimler</p><ul><li><a href="https://marklings.com" target="_blank" rel="noopener">Marklings</a></li><li><a href="https://sosyalcakmak.com" target="_blank" rel="noopener">Flick! Social</a></li></ul></div>
+        <div><p class="meta">Bağlantı</p><ul><li><a href="mailto:info@2wstudio.com">info@2wstudio.com</a></li><li><a href="https://instagram.com/2wstudio" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://x.com/2wstudio" target="_blank" rel="noopener">X</a></li></ul></div>
+        <div><p class="meta">Konum</p><ul><li>Meydan FZ, Dubai</li><li>Birleşik Arap Emirlikleri</li></ul></div>
+      </div>
+      <div class="f-base" style="margin-top:40px">
+        <p>© 2026 2WStudio L.L.C-FZ</p>
+        <a href="#top">Başa dön <span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+  </div>
+</footer>
+</div>
+
+</main>
+
+<script>
+/* TR / EN. English is the source in the markup; Turkish comes from this dictionary, keyed by the English text.
+   Brand signatures stay in English in both: "It starts with *what if?", "Follow the idea.",
+   "Observe. Question. Make." and "Curiosity with intent.". Choice: ?lang=tr, then the saved choice, then the browser language. */
+(function(){
+  var TR={"Skip to content":"İçeriğe geç","Ventures":"Girişimler","Approach":"Yaklaşım","About":"Hakkımızda","Contact":"İletişim","Get in touch":"Bize yazın","Menu":"Menü","Close":"Kapat","Est. 2025":"Kuruluş 2025","Dubai, UAE":"Dubai, BAE","Science / Project Management / Trading / Adventure / AI & Digital":"Bilim / Proje Yönetimi / Ticaret / Macera / Yapay Zekâ ve Dijital","An independent venture studio exploring ideas across industries and turning possibilities into something real.":"Farklı sektörlerde fikirlerin peşine düşen, olasılıkları gerçeğe dönüştüren bağımsız bir girişim stüdyosu.","Get to know us":"Bizi tanıyın","Explore our ventures":"Girişimlerimizi keşfedin","Different fields. One studio.":"Farklı alanlar. Tek stüdyo.","Ideas take":"Fikirler","shape.":"şekil alır.","Not a list of services, but the same curiosity put to work in five different places.":"Bu bir hizmet listesi değil. Aynı merak, beş farklı alanda iş başında.","Science & Experiences":"Bilim ve Deneyim","Exploring new ways to make science, learning and discovery more engaging.":"Bilimi, öğrenmeyi ve keşfetmeyi daha etkileyici kılmanın yeni yollarını arıyoruz.","Science centres, immersive simulations and installations that make an abstract idea suddenly feel real.":"Soyut bir fikri bir anda elle tutulur kılan bilim merkezleri, sürükleyici simülasyonlar ve enstalasyonlar.","Fluid dynamics":"Akışkanlar dinamiği","Aviation":"Havacılık","Human anatomy":"İnsan anatomisi","Museums":"Müzeler","Project Management":"Proje Yönetimi","Planning and running complex installations, from the first layout to the finished space.":"Karmaşık kurulumları ilk yerleşim planından bitmiş mekâna kadar planlıyor ve yönetiyoruz.","Our deepest experience is in flight simulator installations: space design, mockups and the installation itself, carried out with local teams on the ground.":"En derin deneyimimiz uçuş simülatörü kurulumlarında: alan tasarımı, mockup üretimi ve kurulumun kendisi, sahadaki yerel ekiplerle birlikte.","Flight simulators":"Uçuş simülatörleri","Space design":"Alan tasarımı","Mockups":"Mockup","Local teams":"Yerel ekipler","Trading":"Ticaret","Connecting opportunities, markets and partnerships across industries.":"Sektörler arasında fırsatları, pazarları ve ortaklıkları buluşturuyoruz.","Less about selling products, more about solving sourcing problems. When something is hard to find, someone in our network usually knows where to look.":"İşimiz ürün satmaktan çok tedarik sorunlarını çözmek. Bir şeyi bulmak zorsa, ağımızda nereye bakılacağını bilen biri genellikle vardır.","People":"İnsanlar","Products":"Ürünler","Countries":"Ülkeler","Adventure":"Macera","Exploring new possibilities through movement, discovery and experience.":"Hareketin, keşfin ve deneyimin açtığı yeni olasılıkların peşindeyiz.","Paragliding, expeditions and outdoor projects keep us close to the world we are trying to understand.":"Yamaç paraşütü, keşif gezileri ve açık hava projeleri bizi anlamaya çalıştığımız dünyaya yakın tutar.","Paragliding":"Yamaç paraşütü","Expeditions":"Keşif gezileri","Outdoors":"Açık hava","AI Automation & Digital Ventures":"Yapay Zekâ Otomasyonu ve Dijital Girişimler","Building AI automations and digital products around real-world needs.":"Gerçek ihtiyaçlardan yola çıkarak yapay zekâ otomasyonları ve dijital ürünler geliştiriyoruz.","We use AI where it removes real friction for the people involved, not because it is fashionable.":"Yapay zekâyı moda olduğu için değil, insanların işini gerçekten kolaylaştırdığı yerde kullanıyoruz.","Automation":"Otomasyon","Custom tools":"Özel araçlar","Decision support":"Karar desteği","Apps":"Uygulamalar","Our first two apps":"İlk iki uygulamamız","Field":"Alan","In the making":"Hayata geçenler","Beyond the drawing board.":"Çizim masasının ötesinde.","Flagship":"Amiral gemisi","A venture by 2WStudio":"Bir 2WStudio girişimi","Now live":"Yayında","Flick! The Social Lighter":"Flick! Sosyal Çakmak","This is a “social lighter” community.":"Bu bir “sosyal çakmak” topluluğudur.","Scan the code on the lighter, or type it in.":"Çakmağın üstündeki kodu tara ya da yaz.","Somebody finds your lighter and the first spark happens.":"Çakmağını biri bulur, ilk kıvılcım oluşur.","iOS & Android / Social lighter / Community":"iOS ve Android / Sosyal çakmak / Topluluk","Learn as you read":"Okurken öğren","Mark only the words you don’t know.":"Yalnızca bilmediğin kelimeleri işaretle.","Snap the page; the AI reads and translates the marked words.":"Sayfayı kamerayla çek; yapay zeka işaretlileri okur ve çevirir.","Reinforce with cards and quizzes.":"Kartlar ve testlerle pekiştir.","iPhone / Reading / Vocabulary":"iPhone / Okuma / Kelime dağarcığı","Desk":"Masa","The odd requests desk / Always open":"Sıra dışı talepler masası / Her zaman açık","Unfamiliar territory.":"Bilinmeyen topraklar.","Bring us the":"Tuhaf olanı","odd ones.":"bize getirin.","Not every project fits a category, and those tend to be our favourites. People bring us the unusual, the hard to find and the slightly impossible. More often than not, we know how to make it happen.":"Her proje bir kategoriye sığmaz; en sevdiklerimiz de genellikle onlar olur. Bize alışılmadık olanı, bulunması zor olanı ve biraz imkânsız görüneni getirirler. Çoğu zaman da onu nasıl gerçekleştireceğimizi biliriz.","Can you find us an A330 fuselage?":"Bize bir A330 uçak gövdesi bulabilir misiniz?","We need a walk-through model of a human heart.":"İçinde yürünebilen bir insan kalbi modeline ihtiyacımız var.","Find someone who can fly us over a volcano.":"Bizi bir yanardağın üzerinden uçurabilecek birini bulun.","And yes, there have been stranger.":"Ve evet, daha tuhafları da oldu.","Send an odd request":"Sıra dışı bir talep gönderin","Look at it differently.":"Farklı bakın.","A different way of seeing things.":"Bakmanın başka bir yolu.","Beyond the obvious.":"Görünenin ötesinde.","From thought to form.":"Düşünceden biçime.","Look closer. Notice what others overlook.":"Daha yakından bakın. Başkalarının gözden kaçırdığını fark edin.","Challenge the obvious. Consider the alternatives.":"Apaçık olanı sorgulayın. Alternatifleri düşünün.","Give ideas a life beyond thought.":"Fikirlere, düşüncenin ötesinde bir hayat verin.","Philosophy":"Felsefe","The world is an":"Dünya","open question.":"açık bir soru.","There is always more to discover.":"Her zaman keşfedecek bir şey daha var.","We see the world as something that can be questioned, explored and reimagined. We believe curiosity becomes meaningful when it leads to action.":"Dünyayı sorgulanabilen, keşfedilebilen ve yeniden hayal edilebilen bir yer olarak görüyoruz. Merakın, eyleme dönüştüğünde anlam kazandığına inanıyoruz.","Manifesto":"Manifesto","We believe the world is still full of possibilities.":"Dünyanın hâlâ olasılıklarla dolu olduğuna inanıyoruz.","Not everything has been figured out. Not every question has been asked. And not everything has to stay the way it is.":"Her şey çözülmüş değil. Her soru sorulmuş değil. Ve her şey olduğu gibi kalmak zorunda değil.","We find inspiration in everyday life, in unfamiliar places, in other disciplines and in the connections between them.":"İlhamı gündelik hayatta, tanımadığımız yerlerde, başka disiplinlerde ve bunların arasındaki bağlarda buluyoruz.","Some ideas become products. Some become experiences. Others become entirely new ventures.":"Bazı fikirler ürüne dönüşür. Bazıları deneyime. Bazılarıysa bambaşka girişimlere.","We follow the idea, wherever it leads.":"Fikri, nereye götürürse götürsün takip ederiz.","A culture, not a category.":"Bir kategori değil, bir kültür.","A culture of":"Bir merak","curiosity.":"kültürü.","Entrepreneurs, designers, makers and problem-solvers, based in Dubai.":"Dubai merkezli girişimciler, tasarımcılar, üreticiler ve problem çözücüler.","Two waters.":"İki su.","Two minds.":"İki zihin.","The name":"İsim","2WStudio takes its name from its founders, Deniz and Irmak, whose names mean sea and river. Two different perspectives, brought together by a shared curiosity about the world and what it could become.":"2WStudio adını kurucuları Deniz ve Irmak’tan alıyor: bir deniz, bir ırmak. İki farklı bakış açısı, dünyaya ve onun neye dönüşebileceğine duyulan ortak bir merakla bir araya geliyor.","Our name reflects the freedom to move between disciplines, adapt to new circumstances and explore unexpected directions.":"İsmimiz, disiplinler arasında akabilme, yeni koşullara uyum sağlayabilme ve beklenmedik yönleri keşfedebilme özgürlüğünü yansıtıyor.","We are not defined by a single industry or a fixed way of working. We are defined by how we think, what we question and what we choose to make.":"Bizi tek bir sektör ya da sabit bir çalışma biçimi tanımlamaz. Bizi nasıl düşündüğümüz, neyi sorguladığımız ve neyi üretmeyi seçtiğimiz tanımlar.","Connecting the dots comes with the job.":"Noktaları birleştirmek işin doğasında var.","An independent multidisciplinary venture studio, built around curiosity and the drive to make things happen.":"Merak ve bir şeyleri hayata geçirme isteği üzerine kurulu, bağımsız ve çok disiplinli bir girişim stüdyosu.","We explore opportunities, question existing approaches and connect ideas across different industries. Through research, experimentation and development, we turn promising ideas into products, experiences and new ventures.":"Fırsatları keşfediyor, yerleşik yaklaşımları sorguluyor ve farklı sektörlerdeki fikirleri birbirine bağlıyoruz. Araştırma, deney ve geliştirmeyle umut vadeden fikirleri ürünlere, deneyimlere ve yeni girişimlere dönüştürüyoruz.","Our work is not confined to a single industry, medium or way of working. We are interested in where an idea can take us and what it can become.":"İşimiz tek bir sektöre, mecraya ya da çalışma biçimine sığmaz. Bizi ilgilendiren, bir fikrin bizi nereye götürebileceği ve neye dönüşebileceği.","Founded in Dubai":"Dubai’de kuruldu","Fields under one roof":"Alan, tek çatı altında","Ideas in motion":"Hareket hâlinde fikir","Global":"Küresel","A network across borders":"Sınırların ötesine uzanan bir ağ","Six characteristics.":"Altı özellik.","One point of view.":"Tek bir bakış açısı.","Independent.":"Bağımsız.","We think and work on our own terms.":"Kendi koşullarımızla düşünür, kendi koşullarımızla çalışırız.","Curious.":"Meraklı.","We pay attention to what others might overlook.":"Başkalarının gözden kaçırabileceği şeylere dikkat ederiz.","Refined.":"Özenli.","We value clarity, thoughtfulness and detail.":"Açıklığa, düşünceye ve ayrıntıya değer veririz.","Raw.":"Ham.","We appreciate honesty, imperfection and the unfinished process.":"Dürüstlüğü, kusuru ve bitmemiş süreci severiz.","Bold.":"Cesur.","We are willing to explore unfamiliar territory.":"Bilinmeyen topraklara adım atmaktan çekinmeyiz.","Unconventional.":"Alışılmadık.","We are not bound by established ways of doing things.":"Yerleşik yöntemlere bağlı kalmayız.","Open to possibilities.":"Olasılıklara açık.","Let's see where":"Bakalım","it":"nereye","goes.":"varacak.","An idea, a question or an unexpected opportunity. Good conversations are often where things begin.":"Bir fikir, bir soru ya da beklenmedik bir fırsat. Çoğu şey iyi bir sohbetle başlar.","Email":"E-posta","Follow":"Takip edin","Studio":"Stüdyo","Based in Dubai. Working everywhere. If we can't help directly, there is a good chance we know who can.":"Merkezimiz Dubai, çalışma alanımız her yer. Doğrudan yardımcı olamasak da büyük ihtimalle olabilecek birini tanırız.","New message":"Yeni mesaj","To":"Kime","What is it about?":"Konu nedir?","(optional)":"(isteğe bağlı)","A venture idea":"Bir girişim fikri","A partnership":"Bir iş birliği","An odd request":"Sıra dışı bir talep","Press":"Basın","Something else":"Başka bir şey","Your name":"Adınız","Phone":"Telefon","Your idea, question or opportunity":"Fikriniz, sorunuz ya da fırsatınız","Send message":"Mesajı gönder","Something went wrong. Please try again, or write to info@2wstudio.com.":"Bir sorun çıktı. Lütfen tekrar deneyin ya da info@2wstudio.com adresine yazın.","Thank you. It's with us now.":"Teşekkürler. Mesajınız bize ulaştı.","We will read it properly and come back to you.":"Özenle okuyup size dönüş yapacağız.","An independent venture studio.":"Bağımsız bir girişim stüdyosu.","Connect":"Bağlantı","Based":"Konum","United Arab Emirates":"Birleşik Arap Emirlikleri","Back to top":"Başa dön","Please add your name.":"Lütfen adınızı yazın.","Please enter a full email address, like name@company.com.":"Lütfen ad@sirket.com gibi tam bir e-posta adresi yazın.","That number doesn't look complete.":"Bu numara eksik görünüyor.","Please tell us a little about it.":"Lütfen bize biraz anlatın.","Sending":"Gönderiliyor","Search country":"Ülke ara","No matches":"Eşleşme yok","Country code":"Ülke kodu"}, TRA={"2WStudio, back to top":"2WStudio, başa dön","Main":"Ana menü","Mobile":"Mobil menü","Menu":"Menü","Science and Experiences photographs, swipe to browse":"Bilim ve Deneyim fotoğrafları, kaydırarak gezin","A coastline seen through an open train window with a curtain moving in the wind":"Açık bir tren penceresinden görünen kıyı ve rüzgârda savrulan perde","A project board with sketches, notes and threads connecting ideas":"Eskizler, notlar ve fikirleri birbirine bağlayan iplerle dolu bir proje panosu","A riverside city seen through a tram window, layered with reflections":"Tramvay camından, yansımalarla katmanlanmış bir nehir kenarı şehri","A sketchbook, prints and a curl of paper on a sunlit studio table":"Güneş alan bir stüdyo masasında eskiz defteri, baskılar ve kıvrılmış bir kâğıt","Aircraft on display at an airplane park":"Bir uçak parkında sergilenen uçak","Industrial heritage exhibition with historical machinery":"Tarihi makinelerle endüstriyel miras sergisi","Interactive water and drought exhibit in a science centre":"Bir bilim merkezinde etkileşimli su ve kuraklık sergisi","Light split into colours through a prism":"Prizmadan geçip renklere ayrılan ışık","Sound and acoustics exhibit with a tuned tube instrument":"Akortlu borulardan bir çalgıyla ses ve akustik sergisi","Space and astronomy hall with an Earth globe":"Dünya küresiyle uzay ve astronomi salonu","Two people watching a crane lift a shipping container at a port":"Limanda bir vincin konteyner kaldırışını izleyen iki kişi","Two site leads in hard hats planning among scaffolding while a crew works around them":"İskeleler arasında plan yapan baretli iki saha sorumlusu ve çevrelerinde çalışan ekip","Workflow diagrams and an analytics dashboard on screens":"Ekranlarda iş akışı şemaları ve bir analiz paneli","Language":"Dil","Friends laughing and looking at a phone together in a car at night, for the Flick! Social app":"Gece bir arabada birlikte gülüp telefona bakan arkadaşlar, Flick! Social uygulaması için","A blue pencil circling an unknown word on a printed page, for the Marklings app":"Basılı bir sayfada bilinmeyen bir kelimeyi daire içine alan mavi kalem, Marklings uygulaması için","People walking through a long concrete corridor, in black and white":"Uzun bir beton koridorda yürüyen insanlar, siyah beyaz"}, META={"en":{"title":"2WStudio · An independent venture studio in Dubai","desc":"2WStudio is an independent venture studio in Dubai, exploring ideas across science, project management, trading, adventure, AI automation and digital products and turning possibilities into something real."},"tr":{"title":"2WStudio · Dubai merkezli bağımsız bir girişim stüdyosu","desc":"2WStudio, Dubai merkezli bağımsız bir girişim stüdyosu. Bilim, proje yönetimi, ticaret, macera, yapay zekâ otomasyonu ve dijital ürünlerde fikirlerin peşine düşüyor, olasılıkları gerçeğe dönüştürüyor."}};
+  var nodes=[], attrs=[], cur='en';
+  var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:function(n){ return n.parentNode.closest('script,style,svg,.sr-only')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT; }}), n;
+  while((n=w.nextNode())){ var k=n.nodeValue.trim(); if(k && TR[k]) nodes.push({n:n,en:n.nodeValue,k:k}); }
+  document.querySelectorAll('[alt],[aria-label]').forEach(function(el){ ['alt','aria-label'].forEach(function(a){ var v=el.getAttribute(a); if(v && TRA[v]) attrs.push({el:el,a:a,en:v}); }); });
+  var desc=document.querySelector('meta[name="description"]');
+  window.T=function(s){ return (cur==='tr' && TR[s]) || s; };
+  function apply(lang){
+    cur=lang;
+    nodes.forEach(function(o){ o.n.nodeValue = lang==='tr' ? o.en.replace(o.k,TR[o.k]) : o.en; });
+    attrs.forEach(function(o){ o.el.setAttribute(o.a, lang==='tr' ? TRA[o.en] : o.en); });
+    document.documentElement.lang=lang; document.title=META[lang].title; if(desc) desc.setAttribute('content',META[lang].desc);
+    document.querySelectorAll('[data-lang]').forEach(function(b){ b.setAttribute('aria-pressed', String(b.getAttribute('data-lang')===lang)); });
+    var a=document.querySelector('.venture.is-active h3'), vn=document.querySelector('[data-v-name]'); if(a && vn) vn.textContent=a.textContent;
+    document.querySelectorAll('.field .err,.form-err').forEach(function(e){ e.textContent=''; });
+    if(window.noOrphans) window.noOrphans();
+  }
+  /* The English page lives at /, the Turkish page at /tr/ (both are real pages Google can index).
+     Visitors who chose Turkish before, or whose browser is Turkish, are sent from / to /tr/. */
+  var PAGE=document.documentElement.lang==='tr'?'tr':'en', HOME={en:'/',tr:'/tr/'};
+  var q=new URLSearchParams(location.search).get('lang'), saved=null;
+  try{ saved=localStorage.getItem('lang'); }catch(e){}
+  if(PAGE==='tr'){ cur='tr'; }
+  else{
+    var want=(q==='tr'||q==='en') ? q : (saved || ((navigator.language||'').toLowerCase().indexOf('tr')===0 ? 'tr' : 'en'));
+    if(want==='tr'){ location.replace(HOME.tr+location.hash); return; }
+  }
+  document.querySelectorAll('[data-lang]').forEach(function(b){ b.addEventListener('click',function(){
+    var lang=b.getAttribute('data-lang'); if(lang===PAGE) return;
+    try{ localStorage.setItem('lang',lang); }catch(e){}
+    location.href=HOME[lang]+location.hash;
+  }); });
+})();
+</script>
+<script>
+(function(){
+  var doc=document.documentElement;
+  doc.classList.add('js');
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* cover entrance */
+  requestAnimationFrame(function(){requestAnimationFrame(function(){document.body.classList.add('is-loaded')})});
+
+  /* reveal on scroll */
+  var rev=document.querySelectorAll('[data-reveal], .rise:not([data-reveal] .rise)');
+  if('IntersectionObserver' in window && !reduce){
+    var ro=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('is-in');ro.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.06});
+    rev.forEach(function(el){ro.observe(el)});
+  } else { rev.forEach(function(el){el.classList.add('is-in')}); }
+
+  /* nav: solid after 40px; while the cover is showing it stays clear and hides its mark
+     (the cover carries the full logo) */
+  var nav=document.querySelector('[data-nav]'), ventures=document.getElementById('ventures'), heroLogo=document.querySelector('.hero-logo'), footerByObserver=false, footerByScroll=false, ticking=false;
+  function navState(){
+    ticking=false;
+    var navH=nav.offsetHeight;
+    /* optical alignment: on the cover the links sit on the centre line of the big logo, then ride up with it
+       and settle in the middle of the bar */
+    if(heroLogo){ var lr=heroLogo.getBoundingClientRect(); nav.style.setProperty('--ride',Math.max(0,lr.top+lr.height/2-navH/2).toFixed(1)+'px'); }
+    nav.classList.toggle('is-solid',window.scrollY>40);
+    nav.classList.toggle('on-cover',ventures.getBoundingClientRect().top>navH);
+    /* at the very end of the page the footer always counts, whatever the surface check saw
+       (a sticky footer's own top sits at 0 the whole time it waits under Contact, so it can't be the test) */
+    var de=document.documentElement;
+    footerByScroll = window.scrollY+window.innerHeight>=de.scrollHeight-2;
+    nav.classList.toggle('on-footer',footerByObserver||footerByScroll);
+  }
+  window.addEventListener('scroll',function(){ if(!ticking){ ticking=true; requestAnimationFrame(navState); } },{passive:true});
+  window.addEventListener('resize',navState); window.addEventListener('load',navState); setTimeout(navState,1600);
+  navState();
+
+  /* nav colour follows the surface under the bar: the last surface in document order wins,
+     except surfaces marked data-surface-under (the footer waiting beneath Contact) */
+  var surfEls=Array.prototype.slice.call(document.querySelectorAll('[data-surface]')), under=new Set();
+  var throughEl=document.querySelector('[data-through]');
+  /* read from geometry on every scroll frame: the old observer band (36px down to 4% of the screen height)
+     had no height on screens under 900px tall, so iPhone Safari never saw a surface under the bar */
+  function surfState(){
+    var pick=null, low=null, y=36;
+    surfEls.forEach(function(el){ var r=el.getBoundingClientRect(), on=r.top<=y && r.bottom>y;
+      if(el.hasAttribute('data-through-deep') && throughEl) throughEl.classList.toggle('is-deep',on);
+      if(!on) return; if(el.hasAttribute('data-surface-under')) low=el; else pick=el; });
+    if(!pick) pick=low; /* the footer only counts once Contact has moved off the bar */
+    if(pick) nav.setAttribute('data-on',pick.getAttribute('data-surface'));
+    footerByObserver=!!pick && pick.hasAttribute('data-surface-under');
+    nav.classList.toggle('on-footer',footerByObserver||footerByScroll);
+  }
+  var sTick=false;
+  window.addEventListener('scroll',function(){ if(!sTick){ sTick=true; requestAnimationFrame(function(){ sTick=false; surfState(); }); } },{passive:true});
+  window.addEventListener('resize',surfState); window.addEventListener('load',surfState);
+  surfState();
+
+  /* Through the Mark: the logomark is a window onto the photograph and opens as you scroll.
+     Same path as before (scale 1, 2.4, 10, 140 over contain 6% to 74%), drawn as a vector each frame. */
+  var tMark=document.querySelector('[data-through-mark]'), tPin=throughEl && throughEl.querySelector('.through-pin');
+  if(tMark && tPin){
+    var tMove=!reduce && window.CSS && CSS.supports('animation-timeline','view()'), tTick=false,
+        tKeys=[[0,1],[.35,2.4],[.65,10],[1,140]];
+    var throughDraw=function(){
+      tTick=false;
+      var pw=tPin.clientWidth, ph=tPin.clientHeight, w=Math.min(window.innerWidth*.76,1160), h=w*121.63/403.07,
+          x0=pw/2-w/2, y0=ph*.42-h/2, s=1;
+      if(tMove){
+        var r=throughEl.getBoundingClientRect(), span=r.height-window.innerHeight;
+        if(r.bottom<0 || r.top>window.innerHeight) return;
+        var p=span>0 ? (-r.top/span-.06)/.68 : 0; p=Math.min(1,Math.max(0,p));
+        for(var i=1;i<tKeys.length;i++){ if(p<=tKeys[i][0]){ var a=tKeys[i-1], b=tKeys[i]; s=a[1]+(b[1]-a[1])*(p-a[0])/(b[0]-a[0]); break; } }
+      }
+      var ox=x0+w*.8, oy=y0+h*.146;
+      tMark.setAttribute('x',(ox-(ox-x0)*s).toFixed(2)); tMark.setAttribute('y',(oy-(oy-y0)*s).toFixed(2));
+      tMark.setAttribute('width',(w*s).toFixed(2)); tMark.setAttribute('height',(h*s).toFixed(2));
+    };
+    if(tMove) window.addEventListener('scroll',function(){ if(!tTick){ tTick=true; requestAnimationFrame(throughDraw); } },{passive:true});
+    window.addEventListener('resize',function(){ requestAnimationFrame(throughDraw); });
+    throughDraw();
+  }
+
+  /* active nav link */
+  var links=document.querySelectorAll('.nav-links a[href^="#"]:not(.btn)');
+  var lo=new IntersectionObserver(function(es){es.forEach(function(e){ if(e.isIntersecting){ links.forEach(function(a){ a.setAttribute('aria-current', a.getAttribute('href')==='#'+e.target.id ? 'true':'false') }) } })},{rootMargin:'-45% 0px -50% 0px'});
+  ['ventures','approach','about','contact'].forEach(function(id){var el=document.getElementById(id); if(el) lo.observe(el)});
+
+  /* mobile sheet */
+  var sheet=document.querySelector('[data-sheet]'), openBtn=document.querySelector('[data-menu-open]'), closeBtn=document.querySelector('[data-menu-close]');
+  function setSheet(open){
+    sheet.classList.toggle('is-open',open); openBtn.setAttribute('aria-expanded',String(open));
+    document.body.style.overflow=open?'hidden':'';
+    (open?closeBtn:openBtn).focus();
+  }
+  openBtn.addEventListener('click',function(){setSheet(true)});
+  closeBtn.addEventListener('click',function(){setSheet(false)});
+  sheet.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){setSheet(false)})});
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape' && sheet.classList.contains('is-open')) setSheet(false) });
+
+  /* venture index: active row + Follow (the field's photograph follows the cursor, leaving a short trail) */
+  var vlist=document.querySelector('[data-ventures]');
+  var items=vlist.querySelectorAll('.venture');
+  var vBig=document.querySelector('[data-v-big]'), vName=document.querySelector('[data-v-name]');
+  function activate(li){
+    items.forEach(function(x){x.classList.toggle('is-active',x===li)});
+    vBig.textContent=li.querySelector('.v-num').textContent; vName.textContent=li.querySelector('h3').textContent;
+  }
+  items.forEach(function(li){
+    li.addEventListener('mouseenter',function(){activate(li)});
+    li.addEventListener('focusin',function(){activate(li)});
+  });
+  var fine=window.matchMedia('(hover: hover) and (pointer: fine) and (min-width: 1025px)');
+  var card=document.querySelector('[data-follow]'), cin=card.querySelector('.follow-in');
+  if(!reduce && fine.matches){
+    var sets=[].map.call(items,function(li){ var a=li.getAttribute('data-follow-imgs'); return a?{srcs:a.split(','), bw:li.hasAttribute('data-follow-bw'), tint:li.hasAttribute('data-follow-tint')}:null; });
+    sets.forEach(function(s){ if(s) s.srcs.forEach(function(src){ var i=new Image(); i.src=src; }); });
+    var W=0,H=0,tx=0,ty=0,x=0,y=0,raf=0,on=false,row=-1,k=0,last=null,ghosts=[],gi=0;
+    for(var g=0; g<6; g++){ var gh=document.createElement('div'); gh.className='ghost'; gh.setAttribute('aria-hidden','true'); gh.appendChild(new Image()); document.body.appendChild(gh); ghosts.push(gh); }
+    function measure(){ var r=card.getBoundingClientRect(); W=r.width; H=r.height; }
+    function setImg(src,bw,tint){
+      var img=new Image(); img.src=src; img.alt=''; if(bw) img.classList.add('bw'); if(tint) img.classList.add('tint');
+      cin.appendChild(img);
+      var old=[].slice.call(cin.querySelectorAll('img')).slice(0,-1);
+      img.animate([{clipPath:'inset(100% 0 0 0)',transform:'scale(1.15)'},{clipPath:'inset(0 0 0 0)',transform:'scale(1)'}],{duration:650,easing:'cubic-bezier(.16,1,.3,1)'})
+        .onfinish=function(){ old.forEach(function(o){o.remove()}); };
+    }
+    /* the card lives in the free column right of the index, so it never covers the text being read */
+    function target(cx,cy){
+      var lr=vlist.getBoundingClientRect(), zone=window.innerWidth-lr.right;
+      var base=lr.right+Math.max(16,(zone-W)/2);
+      tx=Math.min(window.innerWidth-W-16,base+(cx-(lr.left+lr.width/2))*.12);
+      ty=Math.max(16,Math.min(window.innerHeight-H-16,cy-H/2));
+    }
+    function tick(){
+      x+=(tx-x)*.15; y+=(ty-y)*.15;
+      var rot=Math.max(-7,Math.min(7,(tx-x)*.05+(ty-y)*.025));
+      card.style.transform='translate3d('+x.toFixed(1)+'px,'+y.toFixed(1)+'px,0) rotate('+rot.toFixed(2)+'deg)';
+      raf=(on||Math.abs(tx-x)+Math.abs(ty-y)>.6)?requestAnimationFrame(tick):0;
+    }
+    function drop(){
+      var cur=cin.querySelector('img:last-child'); if(!cur) return;
+      var gh=ghosts[gi++%ghosts.length], im=gh.firstChild;
+      im.src=cur.src; im.className=cur.className;
+      gh.style.width=W+'px'; gh.style.height=H+'px';
+      gh.getAnimations().forEach(function(a){a.cancel()});
+      var tf='translate3d('+x.toFixed(1)+'px,'+y.toFixed(1)+'px,0)';
+      gh.animate([{opacity:.55,transform:tf+' scale(1)'},{opacity:0,transform:tf+' scale(.86)'}],{duration:700,easing:'cubic-bezier(.16,1,.3,1)'});
+    }
+    function hide(){ on=false; row=-1; card.classList.remove('is-on'); if(!raf) raf=requestAnimationFrame(tick); }
+    function show(li,cx,cy){
+      var i=+li.getAttribute('data-img');
+      if(!sets[i]){ if(on) hide(); return; }
+      if(!on){ measure(); target(cx,cy); x=tx; y=ty; on=true; card.classList.add('is-on'); }
+      else target(cx,cy);
+      if(i!==row){ row=i; k=0; setImg(sets[i].srcs[0],sets[i].bw,sets[i].tint); last={x:cx,y:cy}; }
+      if(!raf) raf=requestAnimationFrame(tick);
+    }
+    items.forEach(function(li){
+      li.addEventListener('pointermove',function(e){
+        if(e.pointerType!=='mouse') return;
+        show(li,e.clientX,e.clientY);
+        if(on && last && Math.hypot(e.clientX-last.x,e.clientY-last.y)>140){
+          drop(); last={x:e.clientX,y:e.clientY};
+          var s=sets[row]; if(s && s.srcs.length>1){ k=(k+1)%s.srcs.length; setImg(s.srcs[k],s.bw,s.tint); }
+        }
+      });
+      li.addEventListener('focusin',function(){
+        var r=li.getBoundingClientRect(); measure();
+        show(li,r.left+r.width*.62,r.top+r.height/2);
+      });
+    });
+    vlist.addEventListener('pointerleave',hide);
+    vlist.addEventListener('focusout',function(e){ if(!vlist.contains(e.relatedTarget)) hide(); });
+    window.addEventListener('resize',measure);
+  }
+
+  /* photo reels (mobile and tablet): drift on their own, hand over to a finger or the mouse,
+     and drift on a moment after release. Three copies of the set let it loop both ways.
+     Under reduced motion the reel is a plain swipeable strip. */
+  document.querySelectorAll('[data-reel]').forEach(function(reel){
+    if(reduce) return;
+    var track=reel.querySelector('.reel-track'), orig=[].slice.call(track.children), n=orig.length;
+    for(var c=0; c<2; c++) orig.forEach(function(li){
+      var cl=li.cloneNode(true); cl.setAttribute('aria-hidden','true');
+      cl.querySelectorAll('img').forEach(function(im){ im.alt=''; im.removeAttribute('title'); });
+      track.appendChild(cl);
+    });
+    var setW=0, pos=0, raf=0, last=0, seen=false, user=false, touching=false, idle=0, speed=26, drag=null;
+    function measure(){ var w=track.children[n].offsetLeft-orig[0].offsetLeft; if(w>0){ pos=setW?pos/setW*w:w; setW=w; reel.scrollLeft=pos; } }
+    function wrap(v){ return v<setW*.5 ? v+setW : v>setW*1.5 ? v-setW : v; }
+    function frame(t){
+      raf=0;
+      if(!seen || user || !reel.offsetParent){ last=0; return; }
+      if(!setW) measure();
+      if(setW && last){ pos=wrap(pos+speed*Math.min(.05,(t-last)/1000)); reel.scrollLeft=pos; }
+      last=t; raf=requestAnimationFrame(frame);
+    }
+    function go(){ if(!raf && seen && !user){ last=0; raf=requestAnimationFrame(frame); } }
+    function hold(){ user=true; clearTimeout(idle); }
+    function release(){
+      clearTimeout(idle);
+      idle=setTimeout(function(){ if(touching||drag) return; user=false; pos=wrap(reel.scrollLeft); reel.scrollLeft=pos; go(); },1600);
+    }
+    reel.addEventListener('touchstart',function(){ touching=true; hold(); },{passive:true});
+    reel.addEventListener('touchend',function(){ touching=false; release(); });
+    reel.addEventListener('touchcancel',function(){ touching=false; release(); });
+    /* momentum keeps scrolling after the finger lifts: wait until it settles */
+    reel.addEventListener('scroll',function(){ if(user && !touching && !drag) release(); },{passive:true});
+    reel.addEventListener('wheel',function(){ hold(); release(); },{passive:true});
+    reel.addEventListener('focusin',hold);
+    reel.addEventListener('focusout',release);
+    /* a mouse can drag it too */
+    reel.addEventListener('pointerdown',function(e){
+      if(e.pointerType!=='mouse') return;
+      hold(); drag={x:e.clientX,s:reel.scrollLeft}; reel.setPointerCapture(e.pointerId); reel.style.cursor='grabbing';
+    });
+    reel.addEventListener('pointermove',function(e){ if(drag) reel.scrollLeft=wrap(drag.s-(e.clientX-drag.x)); });
+    function endDrag(){ if(!drag) return; drag=null; reel.style.cursor=''; release(); }
+    reel.addEventListener('pointerup',endDrag);
+    reel.addEventListener('pointercancel',endDrag);
+    window.addEventListener('resize',function(){ if(reel.offsetParent) measure(); });
+    new IntersectionObserver(function(es){ seen=es[0].isIntersecting; if(seen) go(); }).observe(reel);
+  });
+
+  /* G toggles the layout grid (ignored while typing); ?grid in the URL opens with it on */
+  var gl=document.querySelector('[data-gridlines]');
+  if(/[?&]grid\b/.test(location.search)) gl.classList.add('is-on');
+  document.addEventListener('keydown',function(e){
+    if((e.key==='g'||e.key==='G') && !e.metaKey && !e.ctrlKey && !e.altKey && !/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName)) gl.classList.toggle('is-on');
+  });
+
+  /* facts count up once */
+  var counts=document.querySelectorAll('[data-count]');
+  if(!reduce && 'IntersectionObserver' in window){
+    var co=new IntersectionObserver(function(es){es.forEach(function(e){
+      if(!e.isIntersecting) return; co.unobserve(e.target);
+      var el=e.target, to=+el.getAttribute('data-count'), pad=+(el.getAttribute('data-pad')||0), suf=el.getAttribute('data-suffix')||'', t0=null;
+      function step(t){ if(!t0) t0=t; var p=Math.min(1,(t-t0)/1400), v=Math.round(to*(1-Math.pow(1-p,3)));
+        el.textContent=String(v).padStart(pad,'0')+suf; if(p<1) requestAnimationFrame(step); }
+      requestAnimationFrame(step);
+    })},{threshold:.6});
+    counts.forEach(function(c){co.observe(c)});
+  }
+
+  /* contact form: validated here, then posted to /api/contact (the Vercel function that stores it in Supabase).
+     The topic has no column of its own, so it leads the message. */
+  var form=document.querySelector('[data-form]'), box=document.querySelector('[data-contact]'), done=document.querySelector('[data-done]');
+  var rules={
+    name:function(v){return v.trim().length>=2 || T('Please add your name.')},
+    email:function(v){return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim()) || T('Please enter a full email address, like name@company.com.')},
+    phone:function(v){v=v.trim(); return !v || (/^[+()\d\s-]+$/.test(v) && v.replace(/\D/g,'').length>=6) || T("That number doesn't look complete.")},
+    message:function(v){return v.trim().length>=2 || T('Please tell us a little about it.')}
+  };
+  function check(el){
+    var r=rules[el.name](el.value), field=el.closest('.field'), err=field.querySelector('.err');
+    if(r===true){ field.removeAttribute('data-invalid'); el.removeAttribute('aria-invalid'); err.textContent=''; return true; }
+    field.setAttribute('data-invalid',''); el.setAttribute('aria-invalid','true'); err.textContent=r; return false;
+  }
+  var openedAt=Date.now(), tsId=null, SITEKEY='0x4AAAAAAGm3jHZYBS03zZA8';
+  /* Cloudflare Turnstile: usually invisible; only asks for a click when a visitor looks suspicious */
+  window.onTurnstileLoad=function(){
+    var holder=form.querySelector('[data-turnstile]');
+    if(!holder||!window.turnstile) return;
+    tsId=window.turnstile.render(holder,{sitekey:SITEKEY,appearance:'interaction-only','response-field':false,theme:'dark'});
+  };
+  if(window.turnstile) window.onTurnstileLoad();
+  /* phone country code: every country, alphabetical in the page language, with a small flag */
+  var cc=(function(){
+    var RAW='AC247,AD376,AE971,AF93,AG1,AI1,AL355,AM374,AO244,AR54,AS1,AT43,AU61,AW297,AX358,AZ994,BA387,BB1,BD880,BE32,BF226,BG359,BH973,BI257,BJ229,BL590,BM1,BN673,BO591,BQ599,BR55,BS1,BT975,BW267,BY375,BZ501,CA1,CC61,CD243,CF236,CG242,CH41,CI225,CK682,CL56,CM237,CN86,CO57,CR506,CU53,CV238,CW599,CX61,CY357,CZ420,DE49,DJ253,DK45,DM1,DO1,DZ213,EC593,EE372,EG20,EH212,ER291,ES34,ET251,FI358,FJ679,FK500,FM691,FO298,FR33,GA241,GB44,GD1,GE995,GF594,GG44,GH233,GI350,GL299,GM220,GN224,GP590,GQ240,GR30,GT502,GU1,GW245,GY592,HK852,HN504,HR385,HT509,HU36,ID62,IE353,IL972,IM44,IN91,IO246,IQ964,IR98,IS354,IT39,JE44,JM1,JO962,JP81,KE254,KG996,KH855,KI686,KM269,KN1,KP850,KR82,KW965,KY1,KZ7,LA856,LB961,LC1,LI423,LK94,LR231,LS266,LT370,LU352,LV371,LY218,MA212,MC377,MD373,ME382,MF590,MG261,MH692,MK389,ML223,MM95,MN976,MO853,MP1,MQ596,MR222,MS1,MT356,MU230,MV960,MW265,MX52,MY60,MZ258,NA264,NC687,NE227,NF672,NG234,NI505,NL31,NO47,NP977,NR674,NU683,NZ64,OM968,PA507,PE51,PF689,PG675,PH63,PK92,PL48,PM508,PR1,PS970,PT351,PW680,PY595,QA974,RE262,RO40,RS381,RU7,RW250,SA966,SB677,SC248,SD249,SE46,SG65,SH290,SI386,SJ47,SK421,SL232,SM378,SN221,SO252,SR597,SS211,ST239,SV503,SX1,SY963,SZ268,TA290,TC1,TD235,TG228,TH66,TJ992,TK690,TL670,TM993,TN216,TO676,TR90,TT1,TV688,TW886,TZ255,UA380,UG256,US1,UY598,UZ998,VA39,VC1,VE58,VG1,VI1,VN84,VU678,WF681,WS685,XK383,YE967,YT262,ZA27,ZM260,ZW263', wrap=form.querySelector('[data-tel]'), btn=wrap.querySelector('[data-cc-btn]'), pop=wrap.querySelector('[data-cc-pop]'),
+        search=wrap.querySelector('[data-cc-search]'), list=wrap.querySelector('[data-cc-list]'), flagImg=btn.querySelector('[data-cc-flag]'), codeEl=btn.querySelector('[data-cc-code]'),
+        all=RAW.split(',').map(function(s){ return {iso:s.slice(0,2), dial:s.slice(2)}; }), byIso={}, shown=[], active=-1, sel=null, touched=false;
+    all.forEach(function(c){ byIso[c.iso]=c; });
+    function flagUrl(iso){ iso=(iso==='AC'||iso==='TA')?'sh':iso.toLowerCase(); return 'https://flagcdn.com/w40/'+iso+'.png'; }
+    function lang(){ return document.documentElement.lang==='tr'?'tr':'en'; }
+    function names(){ var dn=null; try{ dn=new Intl.DisplayNames([lang()],{type:'region'}); }catch(e){}
+      all.forEach(function(c){ c.name=(dn&&dn.of(c.iso))||c.iso; });
+      all.sort(function(a,b){ return a.name.localeCompare(b.name,lang()); }); }
+    function setSel(c){ sel=c; flagImg.src=flagUrl(c.iso); codeEl.textContent='+'+c.dial; btn.setAttribute('aria-label',T('Country code')+': '+c.name+' +'+c.dial); }
+    function norm(s){ return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/ı/g,'i'); }
+    function render(){
+      var q=norm(search.value.trim()).replace(/^\+/,''); list.innerHTML=''; active=-1;
+      shown=all.filter(function(c){ return !q || norm(c.name).indexOf(q)>-1 || c.dial.indexOf(q)===0 || c.iso.toLowerCase()===q; });
+      if(!shown.length){ var e=document.createElement('li'); e.className='none'; e.textContent=T('No matches'); list.appendChild(e); return; }
+      shown.forEach(function(c,i){
+        var li=document.createElement('li'); li.id='cc-o-'+c.iso; li.setAttribute('role','option'); li.setAttribute('aria-selected',String(c===sel));
+        li.innerHTML='<img class="flag" alt="" width="22" height="16" loading="lazy"><span class="nm"></span><span class="dc"></span>';
+        li.firstChild.src=flagUrl(c.iso); li.children[1].textContent=c.name; li.children[2].textContent='+'+c.dial;
+        li.addEventListener('mousedown',function(ev){ ev.preventDefault(); choose(c); });
+        list.appendChild(li); if(c===sel) active=i;
+      });
+      mark();
+    }
+    function mark(){ [].forEach.call(list.children,function(li,i){ li.classList.toggle('is-active',i===active); });
+      var a=list.children[active]; if(a&&a.id){ search.setAttribute('aria-activedescendant',a.id); a.scrollIntoView({block:'nearest'}); } else search.removeAttribute('aria-activedescendant'); }
+    function open(){ pop.hidden=false; btn.setAttribute('aria-expanded','true'); search.value=''; search.placeholder=T('Search country'); search.setAttribute('aria-label',T('Search country')); render(); search.focus(); }
+    function close(back){ pop.hidden=true; btn.setAttribute('aria-expanded','false'); if(back) btn.focus(); }
+    function choose(c){ touched=true; setSel(c); close(false); form.phone.focus(); }
+    btn.addEventListener('click',function(){ pop.hidden?open():close(true); });
+    btn.addEventListener('keydown',function(e){ if(e.key==='ArrowDown'||e.key==='ArrowUp'){ e.preventDefault(); open(); } });
+    search.addEventListener('input',function(){ render(); if(shown.length){ active=0; mark(); } });
+    search.addEventListener('keydown',function(e){
+      if(e.key==='ArrowDown'){ e.preventDefault(); active=Math.min(active+1,shown.length-1); mark(); }
+      else if(e.key==='ArrowUp'){ e.preventDefault(); active=Math.max(active-1,0); mark(); }
+      else if(e.key==='Enter'){ e.preventDefault(); if(shown[active]) choose(shown[active]); }
+      else if(e.key==='Escape'){ e.preventDefault(); close(true); }
+      else if(e.key==='Tab'){ close(false); }
+    });
+    document.addEventListener('mousedown',function(e){ if(!pop.hidden && !wrap.contains(e.target)) close(false); });
+    names();
+    /* preselect from the visitor's IP country (Vercel geo header via /api/geo); browser language region and UAE are the fallbacks */
+    var guess=((navigator.language||'').split('-')[1]||'').toUpperCase();
+    setSel(byIso[guess]||byIso.AE);
+    fetch('/api/geo').then(function(r){ return r.ok?r.json():null; }).then(function(j){
+      var c=j&&byIso[(j.country||'').toUpperCase()]; if(c && !touched) setSel(c);
+    }).catch(function(){});
+    new MutationObserver(function(){ names(); setSel(sel); if(!pop.hidden){ search.placeholder=T('Search country'); render(); } }).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+    return { full:function(){ var n=form.phone.value.trim(); if(!n) return null; if(n.charAt(0)==='+') return n; return '+'+sel.dial+' '+n.replace(/^0+/,''); } };
+  })();
+  form.querySelectorAll('.field [name]').forEach(function(el){
+    el.addEventListener('blur',function(){ if(el.value) check(el) });
+    el.addEventListener('input',function(){ if(el.closest('.field').hasAttribute('data-invalid')) check(el) });
+  });
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var first=null;
+    form.querySelectorAll('.field [name]').forEach(function(el){ if(!check(el) && !first) first=el });
+    if(first){ first.focus(); return; }
+    var btn=form.querySelector('[type=submit]'), ferr=form.querySelector('[data-form-err]'), topic=form.querySelector('[name=topic]:checked');
+    btn.disabled=true; btn.firstChild.textContent=T('Sending')+' '; ferr.textContent='';
+    var msg=form.message.value.trim();
+    fetch('/api/contact',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({
+      name:form.name.value.trim(), email:form.email.value.trim(), phone:cc.full(),
+      message:(topic?'['+topic.value+'] ':'')+msg,
+      website:(form.querySelector('[data-hp]')||{}).value||'',
+      elapsed:Date.now()-openedAt,
+      turnstileToken:(window.turnstile&&tsId!==null)?window.turnstile.getResponse(tsId):''
+    })}).then(function(r){
+      if(!r.ok) throw new Error('status '+r.status);
+      box.classList.add('is-sent'); done.focus();
+    }).catch(function(){
+      if(window.turnstile&&tsId!==null) window.turnstile.reset(tsId);
+      btn.disabled=false; btn.firstChild.textContent=T('Send message')+' ';
+      ferr.textContent=T('Something went wrong. Please try again, or write to info@2wstudio.com.');
+    });
+  });
+})();
+
+/* no orphan words: tie the last two words of every running text together (backs up text-wrap:pretty).
+   Runs again after every language switch. */
+window.noOrphans=function(){
+  var sel='p,li,dd,dt,figcaption,blockquote,label,h2,h3,h4,.cap span';
+  document.querySelectorAll(sel).forEach(function(el){
+    if(el.closest('svg,script,style,.sr-only')) return;
+    var w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,null),n,last=null;
+    while((n=w.nextNode())){ if(/\S/.test(n.nodeValue)) last=n; }
+    if(!last||el.textContent.trim().split(/\s+/).length<3) return;
+    last.nodeValue=last.nodeValue.replace(/ (\S+\s*)$/,'\u00a0$1');
+  });
+};
+window.noOrphans();
+</script>
+<script src="/assets/js/wayglim-hero.js" defer=""></script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&amp;onload=onTurnstileLoad" async="" defer=""></script>
+
+
+</body></html>
